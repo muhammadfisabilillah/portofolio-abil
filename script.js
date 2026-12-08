@@ -25,11 +25,14 @@ document.addEventListener('keydown', function (e) {
 // =====================
 // MORE PROJECTS TOGGLE
 // =====================
-document.getElementById('more-projects-btn').addEventListener('click', function () {
-  const hiddenCards = document.querySelectorAll('#projects .project-card.hidden');
-  hiddenCards.forEach(card => card.classList.remove('hidden'));
-  this.style.display = 'none';
-});
+const moreProjectsBtn = document.getElementById('more-projects-btn');
+if (moreProjectsBtn) {
+  moreProjectsBtn.addEventListener('click', function () {
+    const hiddenCards = document.querySelectorAll('#projects .project-card.hidden');
+    hiddenCards.forEach(card => card.classList.remove('hidden'));
+    this.style.display = 'none';
+  });
+}
 
 // =====================
 // SMOOTH SCROLL (fallback for older browsers)
@@ -68,3 +71,48 @@ window.addEventListener('scroll', () => {
     }
   });
 });
+
+// =====================
+// THEME TOGGLE (DARK MODE)
+// =====================
+const themeToggle = document.getElementById('theme-toggle');
+const setThemeIcon = () => {
+  themeToggle.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+};
+
+const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+const savedTheme = localStorage.getItem('theme');
+
+if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+  document.body.classList.add('dark');
+}
+setThemeIcon();
+
+themeToggle.addEventListener('click', () => {
+  document.body.classList.toggle('dark');
+  localStorage.setItem('theme', document.body.classList.contains('dark') ? 'dark' : 'light');
+  setThemeIcon();
+});
+
+// =====================
+// BACK TO TOP
+// =====================
+const backToTop = document.getElementById('back-to-top');
+window.addEventListener('scroll', () => {
+  backToTop.classList.toggle('visible', window.scrollY > 300);
+});
+backToTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// =====================
+// REVEAL ON SCROLL
+// =====================
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('active');
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));

@@ -13,6 +13,7 @@
   <div class="logo">Abil.</div>
   <ul>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#in-progress">In Progress</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#gallery">Gallery</a></li>
@@ -20,20 +21,21 @@
     <li><a href="#certificates">certificates</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Ganti mode gelap/terang">🌙</button>
 </nav>
 
 <!-- HERO -->
-<section id="hero">
+<section id="hero" class="reveal">
   <div class="hero-text">
     <div class="tag">Portfolio — Muhammad Fisabilillah</div>
-    <h1>Information Systems Student |<br><span>AI &amp; Full-Stack Developer</span></h1>
+    <h1>Information Systems Student |<br><span>AI & Full-Stack Developer</span></h1>
     <p>Information Systems student at Telkom University Surabaya building AI-powered applications and full-stack web products. Currently enrolled in the GCI World 2026 course by Matsuo Laboratory (Python, statistics, machine learning).</p>
     <div class="links">
     <a href="#experience" class="btn-primary">
         See My Experience
     </a>
 
-    <a href="files/CV_Muhammad_Fisabilillah.pdf" download class="btn-secondary">
+    <a href="files/Muhammad Fisabilillah-new-resume.pdf" download class="btn-secondary">
         Download CV
     </a>
 
@@ -60,78 +62,126 @@
   </div>
 </section>
 
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+  <div class="section-label">About Me</div>
+
+  <div class="about-summary">
+    <img src="images/gallery/about.jpeg" alt="Muhammad Fisabilillah" class="about-photo">
+    <h2>Muhammad Fisabilillah</h2>
+    <p class="about-subtitle">Information Systems Student — AI &amp; Full-Stack Developer</p>
+
+    <p>I'm an Information Systems student at Telkom University Surabaya focused on AI and Full-Stack Development. I build real, useful applications — from public information systems to e-commerce and AI agents for fraud detection.</p>
+
+    <p>Outside of code, I'm active in campus organizations, social activities, and business administration journal writing. I believe technology is most valuable when it solves real problems in society.</p>
+
+    <div class="about-stats-inline">
+      <div><strong>400+</strong><span>MSME partners educated</span></div>
+      <div><strong>7+</strong><span>work experiences</span></div>
+      <div><strong>9+</strong><span>certificates &amp; awards</span></div>
+      <div><strong>3.70 / 4.00</strong><span>GPA</span></div>
+    </div>
+  </div>
+</section>
+
 <!-- PROJECTS -->
-<section id="projects" class="section">
+<section id="projects" class="section reveal">
   <div class="section-label">Projects</div>
   <div class="project-grid">
-    <div class="project-card">
-      <h3>Nexora</h3>
-      <span class="year">Year: [I will fill in]</span>
-      <p>AI-powered career intelligence platform.</p>
+    <div class="project-card featured">
+      <h3>Visual Portfolio</h3>
+      <span class="year">2026</span>
+      <p>A modern, responsive photography/visual portfolio website showcasing creative work with smooth animations and optimized image galleries. Built with Next.js and deployed on Vercel.</p>
       <div class="project-tags">
-        <span>Next.js</span><span>TypeScript</span><span>Prisma</span><span>Supabase (PostgreSQL)</span>
+        <span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vercel</span>
       </div>
-      <a href="#" class="project-link">GitHub / Demo</a>
+      <a href="https://web-foto-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+        Live Demo <span class="link-arrow">→</span>
+      </a>
     </div>
 
-    <div class="project-card">
-      <h3>RAG Chatbot for Academic Services</h3>
-      <span class="year">Year: [I will fill in]</span>
-      <p>A Retrieval-Augmented Generation chatbot for academic-service questions.</p>
+    <div class="project-card featured">
+      <h3>SIGAP (Sistem Informasi Gerak Aduan Publik)</h3>
+      <span class="year">2025</span>
+      <p>A Progressive Web App (PWA) for public complaint reporting in Surabaya. Features real-time status tracking, community upvoting for priority escalation, GPS-based location detection, interactive maps (Leaflet), and role-based access for citizens, admins, and district officers. Built by a 5-person team using Scrum.</p>
       <div class="project-tags">
-        <span>[I will fill in]</span>
+        <span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Prisma</span><span>Supabase (PostgreSQL)</span><span>Leaflet</span><span>PWA</span>
       </div>
-      <a href="#" class="project-link">GitHub / Demo</a>
+      <a href="https://sigap-web-five.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+        Live Demo <span class="link-arrow">→</span>
+      </a>
     </div>
 
-    <div class="project-card">
-      <h3>DUA FARM — E-Commerce &amp; Automated Bookkeeping Web App</h3>
+    <div class="project-card featured">
+      <h3>DUA FARM — E-Commerce & Automated Bookkeeping Web App</h3>
       <span class="year">2026</span>
       <p>An integrated e-commerce platform for an SME with a dynamic WhatsApp checkout and real-time automated bookkeeping via the Google Sheets API.</p>
       <div class="project-tags">
         <span>Next.js</span><span>TypeScript</span><span>Zustand</span><span>Google Sheets API</span>
       </div>
-      <a href="#" class="project-link">GitHub / Demo</a>
+      <a href="https://dua-farm.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+        Live Demo <span class="link-arrow">→</span>
+      </a>
     </div>
 
-    <div class="project-card">
-      <h3>Student Performance Prediction Using Machine Learning</h3>
+    <div class="project-card featured">
+      <h3>ScamPilot AI — Hackathon Remote Control Investigation Agent</h3>
       <span class="year">2026</span>
-      <p>Classification models (Decision Tree, Random Forest, KNN) with SMOTE for imbalanced data, evaluated with Accuracy, Precision, Recall, and F1-Score.</p>
+      <p>An AI-powered scam triage agent built for the "Remote Control AI" hackathon. Paste a suspicious message and it redacts PII, extracts risk indicators, scores deterministically, investigates linked URLs with a headless browser (Playwright), and generates evidence-backed explanations via Groq — all with human-in-the-loop control. Includes local investigation history and copy-ready report drafts.</p>
       <div class="project-tags">
-        <span>Python</span><span>scikit-learn</span>
+        <span>Next.js 15</span><span>TypeScript</span><span>Tailwind CSS</span><span>Prisma</span><span>SQLite</span><span>Groq</span><span>Playwright</span><span>Zod</span>
       </div>
-      <a href="#" class="project-link">GitHub / Demo</a>
+      <a href="https://scam-hackathon.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+        Live Demo <span class="link-arrow">→</span>
+      </a>
     </div>
 
-    <div class="project-toggle">
-      <button id="more-projects-btn">More projects</button>
+    <div class="project-card featured">
+      <h3>Code for Change — BudayaKita</h3>
+      <span class="year">2026</span>
+      <p>A civic-tech web platform that preserves and promotes Indonesian culture. Built as part of the Code for Change initiative, it presents cultural content in a modern, accessible interface designed for community participation.</p>
+      <div class="project-tags">
+        <span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vercel</span>
+      </div>
+      <a href="https://code-for-change-budayakita.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+        Live Demo <span class="link-arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- IN PROGRESS -->
+<section id="in-progress" class="section reveal">
+  <div class="section-label">In Progress</div>
+  <div class="project-grid">
+    <div class="project-card featured">
+      <h3>Inovboyo — DASHCAM SIER Command Center</h3>
+      <span class="year">2026 · In Progress</span>
+      <p>Prototype dashboard command center for monitoring the SIER industrial area, built for Surabaya Innovathon 2026 (team Duta Telkom, Telkom University Surabaya — SIER-09). Integrates multiple data layers (GIS, CCTV, sensors, assets, traffic) with real-time indicators for congestion, fire, and security risk.</p>
+      <div class="project-tags">
+        <span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>Vercel</span>
+      </div>
+      <a href="https://github.com/muhammadfisabilillah/inovboyo" target="_blank" rel="noopener noreferrer" class="project-link">
+        View on GitHub <span class="link-arrow">→</span>
+      </a>
     </div>
 
-    <div class="project-card hidden">
-      <h3>SIGAP (Sistem Informasi Gerak Aduan Publik)</h3>
-      <span class="year">Year: [I will fill in]</span>
-      <p>A public complaint information system built as a 2-person team.</p>
+    <div class="project-card featured">
+      <h3>KB 'Aisyiyah 2 Dau — Website &amp; ECMS</h3>
+      <span class="year">2026 · In Progress</span>
+      <p>Official website for KB 'Aisyiyah 2 Dau (early-childhood school under Pimpinan Cabang 'Aisyiyah Dau, Malang), built on Laravel with a config-driven Extensible CMS. Every text, image, and collection — gallery, articles, staff — is editable from <code>/admin</code> without touching layout code.</p>
       <div class="project-tags">
-        <span>[I will fill in]</span>
+        <span>Laravel</span><span>PHP 8.3</span><span>Tailwind CSS</span><span>MySQL</span>
       </div>
-      <a href="https://github.com/muhammadfisabilillah/sigap-web" class="project-link" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </div>
-
-    <div class="project-card hidden">
-      <h3>Product &amp; Category Admin Panel (CRUD)</h3>
-      <span class="year">Year: [I will fill in]</span>
-      <p>Admin panel for managing products and categories, deployed on Azure App Service.</p>
-      <div class="project-tags">
-        <span>NestJS</span><span>Prisma</span><span>MySQL</span><span>Azure App Service</span>
-      </div>
-      <a href="#" class="project-link">GitHub / Demo</a>
+      <a href="https://github.com/abahdzanil/pengmas-kbaisyiyah" target="_blank" rel="noopener noreferrer" class="project-link">
+        View on GitHub <span class="link-arrow">→</span>
+      </a>
     </div>
   </div>
 </section>
 
 <!-- PUBLICATIONS -->
-<section id="publications" class="section">
+<section id="publications" class="section reveal">
   <div class="section-label">Publications</div>
   <div class="publication-card">
     <h3>Analysis of the Financing Eligibility Assessment Business Process Using the Business Process Improvement (BPI) Method</h3>
@@ -144,7 +194,7 @@
 </section>
 
 <!-- EXPERIENCE -->
-<section id="experience">
+<section id="experience" class="reveal">
   <div class="section-label">Work Experience</div>
 
   <div class="exp-item">
@@ -247,7 +297,7 @@
 </section>
 
 <!-- EDUCATION -->
-<section id="education">
+<section id="education" class="reveal">
   <div class="section-label">Education</div>
   <div class="edu-item">
     <h3>Telkom University Surabaya</h3>
@@ -259,7 +309,7 @@
 </section>
 
 <!-- GALLERY -->
-<section id="gallery">
+<section id="gallery" class="reveal">
   <div class="section-label">Gallery</div>
   <div class="gallery-grid">
    <div class="gallery-item" onclick="openLightbox('images/gallery/galeri-1.jpeg')">
@@ -311,7 +361,7 @@
 </section>
 
 <!-- SKILLS -->
-<section id="skills" class="section">
+<section id="skills" class="section reveal">
     <div class="section-label">SKILLS</div>
 
     <div class="skills-container">
@@ -331,7 +381,7 @@
         </div>
 
         <div class="skill-category">
-            <h3>Data Science &amp; ML</h3>
+            <h3>Data Science & ML</h3>
             <div class="skill-tags">
                 <span>Statistics</span>
                 <span>Classification</span>
@@ -345,7 +395,7 @@
         </div>
 
         <div class="skill-category">
-            <h3>AI &amp; LLM Applications</h3>
+            <h3>AI & LLM Applications</h3>
             <div class="skill-tags">
                 <span>RAG</span>
                 <span>Google Gemini API</span>
@@ -353,7 +403,7 @@
         </div>
 
         <div class="skill-category">
-            <h3>Web &amp; Backend</h3>
+            <h3>Web & Backend</h3>
             <div class="skill-tags">
                 <span>Next.js</span>
                 <span>React</span>
@@ -369,7 +419,7 @@
         </div>
 
         <div class="skill-category">
-            <h3>Cloud &amp; Tools</h3>
+            <h3>Cloud & Tools</h3>
             <div class="skill-tags">
                 <span>Azure App Service</span>
                 <span>Docker</span>
@@ -393,7 +443,7 @@
     </div>
 </section>
 
-<section id="certificates" class="section">
+<section id="certificates" class="section reveal">
     <div class="section-label">Certificates</div>
 
     <div class="gallery-grid">
@@ -442,7 +492,7 @@
 </section>
 
 <!-- CONTACT -->
-<section id="contact">
+<section id="contact" class="reveal">
   <div class="section-label">Contact</div>
   <p>Let's connect — whether it's for collaboration, internship, or just a chat about tech & business.</p>
   <div class="contact-links">
@@ -451,6 +501,8 @@
     <a href="tel:085866070448">085866070448</a>
   </div>
 </section>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Kembali ke atas">↑</button>
 
 <footer>© 2026 Muhammad Fisabilillah · Surabaya, Jawa Timur</footer>
 
