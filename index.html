@@ -13,6 +13,7 @@
   <div class="logo">Abil.</div>
   <ul>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#in-progress">In Progress</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#gallery">Gallery</a></li>
@@ -20,10 +21,11 @@
     <li><a href="#certificates">certificates</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Ganti mode gelap/terang">🌙</button>
 </nav>
 
 <!-- HERO -->
-<section id="hero">
+<section id="hero" class="reveal">
   <div class="hero-text">
     <div class="tag">Portfolio — Muhammad Fisabilillah</div>
     <h1>Information Systems Student |<br><span>AI & Full-Stack Developer</span></h1>
@@ -33,7 +35,7 @@
         See My Experience
     </a>
 
-    <a href="files/CV_Muhammad_Fisabilillah.pdf" download class="btn-secondary">
+    <a href="files/Muhammad Fisabilillah-new-resume.pdf" download class="btn-secondary">
         Download CV
     </a>
 
@@ -60,8 +62,30 @@
   </div>
 </section>
 
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+  <div class="section-label">About Me</div>
+
+  <div class="about-summary">
+    <img src="images/gallery/about.jpeg" alt="Muhammad Fisabilillah" class="about-photo">
+    <h2>Muhammad Fisabilillah</h2>
+    <p class="about-subtitle">Information Systems Student — AI &amp; Full-Stack Developer</p>
+
+    <p>I'm an Information Systems student at Telkom University Surabaya focused on AI and Full-Stack Development. I build real, useful applications — from public information systems to e-commerce and AI agents for fraud detection.</p>
+
+    <p>Outside of code, I'm active in campus organizations, social activities, and business administration journal writing. I believe technology is most valuable when it solves real problems in society.</p>
+
+    <div class="about-stats-inline">
+      <div><strong>400+</strong><span>MSME partners educated</span></div>
+      <div><strong>7+</strong><span>work experiences</span></div>
+      <div><strong>9+</strong><span>certificates &amp; awards</span></div>
+      <div><strong>3.70 / 4.00</strong><span>GPA</span></div>
+    </div>
+  </div>
+</section>
+
 <!-- PROJECTS -->
-<section id="projects" class="section">
+<section id="projects" class="section reveal">
   <div class="section-label">Projects</div>
   <div class="project-grid">
     <div class="project-card featured">
@@ -112,23 +136,52 @@
       </a>
     </div>
 
-    <div class="project-toggle">
-      <button id="more-projects-btn">More projects</button>
+    <div class="project-card featured">
+      <h3>Code for Change — BudayaKita</h3>
+      <span class="year">2026</span>
+      <p>A civic-tech web platform that preserves and promotes Indonesian culture. Built as part of the Code for Change initiative, it presents cultural content in a modern, accessible interface designed for community participation.</p>
+      <div class="project-tags">
+        <span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vercel</span>
+      </div>
+      <a href="https://code-for-change-budayakita.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+        Live Demo <span class="link-arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- IN PROGRESS -->
+<section id="in-progress" class="section reveal">
+  <div class="section-label">In Progress</div>
+  <div class="project-grid">
+    <div class="project-card featured">
+      <h3>Inovboyo — DASHCAM SIER Command Center</h3>
+      <span class="year">2026 · In Progress</span>
+      <p>Prototype dashboard command center for monitoring the SIER industrial area, built for Surabaya Innovathon 2026 (team Duta Telkom, Telkom University Surabaya — SIER-09). Integrates multiple data layers (GIS, CCTV, sensors, assets, traffic) with real-time indicators for congestion, fire, and security risk.</p>
+      <div class="project-tags">
+        <span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>Vercel</span>
+      </div>
+      <a href="https://github.com/muhammadfisabilillah/inovboyo" target="_blank" rel="noopener noreferrer" class="project-link">
+        View on GitHub <span class="link-arrow">→</span>
+      </a>
     </div>
 
-    <div class="project-card hidden">
-      <h3>Product & Category Admin Panel (CRUD)</h3>
-      <span class="year">Year: [I will fill in]</span>
-      <p>Admin panel for managing products and categories, deployed on Azure App Service.</p>
+    <div class="project-card featured">
+      <h3>KB 'Aisyiyah 2 Dau — Website &amp; ECMS</h3>
+      <span class="year">2026 · In Progress</span>
+      <p>Official website for KB 'Aisyiyah 2 Dau (early-childhood school under Pimpinan Cabang 'Aisyiyah Dau, Malang), built on Laravel with a config-driven Extensible CMS. Every text, image, and collection — gallery, articles, staff — is editable from <code>/admin</code> without touching layout code.</p>
       <div class="project-tags">
-        <span>NestJS</span><span>Prisma</span><span>MySQL</span><span>Azure App Service</span>
+        <span>Laravel</span><span>PHP 8.3</span><span>Tailwind CSS</span><span>MySQL</span>
       </div>
+      <a href="https://github.com/abahdzanil/pengmas-kbaisyiyah" target="_blank" rel="noopener noreferrer" class="project-link">
+        View on GitHub <span class="link-arrow">→</span>
+      </a>
     </div>
   </div>
 </section>
 
 <!-- PUBLICATIONS -->
-<section id="publications" class="section">
+<section id="publications" class="section reveal">
   <div class="section-label">Publications</div>
   <div class="publication-card">
     <h3>Analysis of the Financing Eligibility Assessment Business Process Using the Business Process Improvement (BPI) Method</h3>
@@ -141,7 +194,7 @@
 </section>
 
 <!-- EXPERIENCE -->
-<section id="experience">
+<section id="experience" class="reveal">
   <div class="section-label">Work Experience</div>
 
   <div class="exp-item">
@@ -244,7 +297,7 @@
 </section>
 
 <!-- EDUCATION -->
-<section id="education">
+<section id="education" class="reveal">
   <div class="section-label">Education</div>
   <div class="edu-item">
     <h3>Telkom University Surabaya</h3>
@@ -256,7 +309,7 @@
 </section>
 
 <!-- GALLERY -->
-<section id="gallery">
+<section id="gallery" class="reveal">
   <div class="section-label">Gallery</div>
   <div class="gallery-grid">
    <div class="gallery-item" onclick="openLightbox('images/gallery/galeri-1.jpeg')">
@@ -308,7 +361,7 @@
 </section>
 
 <!-- SKILLS -->
-<section id="skills" class="section">
+<section id="skills" class="section reveal">
     <div class="section-label">SKILLS</div>
 
     <div class="skills-container">
@@ -390,7 +443,7 @@
     </div>
 </section>
 
-<section id="certificates" class="section">
+<section id="certificates" class="section reveal">
     <div class="section-label">Certificates</div>
 
     <div class="gallery-grid">
@@ -439,7 +492,7 @@
 </section>
 
 <!-- CONTACT -->
-<section id="contact">
+<section id="contact" class="reveal">
   <div class="section-label">Contact</div>
   <p>Let's connect — whether it's for collaboration, internship, or just a chat about tech & business.</p>
   <div class="contact-links">
@@ -448,6 +501,8 @@
     <a href="tel:085866070448">085866070448</a>
   </div>
 </section>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Kembali ke atas">↑</button>
 
 <footer>© 2026 Muhammad Fisabilillah · Surabaya, Jawa Timur</footer>
 
