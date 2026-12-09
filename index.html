@@ -18,7 +18,8 @@
     <li><a href="#experience">Experience</a></li>
     <li><a href="#gallery">Gallery</a></li>
     <li><a href="#skills">Skills</a></li>
-    <li><a href="#certificates">certificates</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#hki">HKI</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <button id="theme-toggle" class="theme-toggle" aria-label="Ganti mode gelap/terang">🌙</button>
@@ -145,6 +146,18 @@
       </div>
       <a href="https://code-for-change-budayakita.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
         Live Demo <span class="link-arrow">→</span>
+      </a>
+    </div>
+
+    <div class="project-card featured">
+      <h3>Loom — Local Context Graph for Coding Agents</h3>
+      <span class="year">2026</span>
+      <p>A local context graph that connects code, notes, and agent memories so an AI coding agent retrieves context that actually matters. It ingests the repository, design notes, and past session memories into one embedded graph and answers "given this file or symbol, what context should the agent see next?" — using multi-hop Cypher traversals and vector search over a portable single-file Relate store. Ships with a FastAPI + React web UI and an MCP server exposing <code>context</code>, <code>remember</code>, and <code>search</code> tools.</p>
+      <div class="project-tags">
+        <span>Python</span><span>FastAPI</span><span>React</span><span>Vite</span><span>Relate (Neo4j)</span><span>Cypher</span><span>MCP</span>
+      </div>
+      <a href="https://github.com/muhammadfisabilillah/neo4j-hackathon" target="_blank" rel="noopener noreferrer" class="project-link">
+        View on GitHub <span class="link-arrow">→</span>
       </a>
     </div>
   </div>
@@ -448,6 +461,11 @@
 
     <div class="gallery-grid">
 
+        <div class="gallery-item" onclick="openLightbox('images/certificates/HCNA0212261788_ki_file_cert_page-0001.jpg', ['images/certificates/HCNA0212261788_ki_file_cert_page-0001.jpg', 'images/certificates/HCNA0212261788_ki_file_cert_page-0002.jpg'])">
+            <img src="images/certificates/HCNA0212261788_ki_file_cert_page-0001.jpg" alt="HKI - Surat Pencatatan Ciptaan page 1">
+            <div class="caption">HKI Hak Cipta — Buku Panduan Lengkap Penggunaan Website Company Profile Sekolah Alam 'Aisyiyah Dau (No. 001681967) · 2 pages</div>
+        </div>
+
         <div class="gallery-item" onclick="openLightbox('images/certificates/sertif-1.jpeg')">
             <img src="images/certificates/sertif-1.jpeg" alt="Certificate 1">
             <div class="caption">[Certificate title 1]</div>
@@ -491,6 +509,19 @@
     </div>
 </section>
 
+<!-- HKI -->
+<section id="hki" class="section reveal">
+  <div class="section-label">HKI — Intellectual Property</div>
+  <div class="edu-item">
+    <h3>Surat Pencatatan Ciptaan — Kementerian Hukum RI</h3>
+    <p class="gpa">Hak Cipta · Jenis: Modul · No. Pencatatan 001681967</p>
+    <p><strong>Judul Ciptaan:</strong> Buku Panduan Lengkap Penggunaan Website Company Profile Sekolah Alam 'Aisyiyah Dau</p>
+    <p><strong>Pencipta:</strong> Fandisya Rahman, Adzanil Rachmadhi Putra, dkk (termasuk Muhammad Fisabilillah)</p>
+    <p><strong>Pemegang Hak Cipta:</strong> Universitas Telkom</p>
+    <p class="note">No. Permohonan EC002026258667 · Diumumkan 4 Desember 2026 di Kota Surabaya · Perlindungan 50 tahun. <a href="images/certificates/HCNA0212261788_ki_file_cert.pdf" target="_blank" rel="noopener noreferrer">Lihat sertifikat (PDF) →</a></p>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section id="contact" class="reveal">
   <div class="section-label">Contact</div>
@@ -509,7 +540,7 @@
 <!-- LIGHTBOX -->
 <div id="lightbox">
   <span class="close" onclick="closeLightbox()">&#x2715;</span>
-  <img id="lightbox-img" src="" alt="" />
+  <div id="lightbox-content"></div>
 </div>
 
 <script src="script.js"></script>

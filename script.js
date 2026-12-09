@@ -1,10 +1,20 @@
 // =====================
 // LIGHTBOX
 // =====================
-function openLightbox(src) {
-  document.getElementById('lightbox-img').src = src;
+function openLightbox(src, pages) {
+  const content = document.getElementById('lightbox-content');
+  const list = pages && pages.length ? pages : [src];
+  content.innerHTML = '';
+  list.forEach(function (pageSrc, i) {
+    const img = document.createElement('img');
+    img.src = pageSrc;
+    img.alt = list.length > 1 ? 'Page ' + (i + 1) : '';
+    content.appendChild(img);
+  });
+  content.classList.toggle('multi', list.length > 1);
   document.getElementById('lightbox').classList.add('active');
   document.body.style.overflow = 'hidden';
+  content.scrollTop = 0;
 }
 
 function closeLightbox() {
