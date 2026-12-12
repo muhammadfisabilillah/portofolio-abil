@@ -6,6 +6,7 @@
   <title>Muhammad Fisabilillah</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <noscript><style>.project-toggle { display: none !important; }</style></noscript>
 </head>
 <body>
 
@@ -88,7 +89,7 @@
 <!-- PROJECTS -->
 <section id="projects" class="section reveal">
   <div class="section-label">Projects</div>
-  <div class="project-grid">
+  <div class="project-grid" id="projects-grid">
     <div class="project-card featured">
       <h3>Visual Portfolio</h3>
       <span class="year">2026</span>
@@ -156,10 +157,52 @@
       <div class="project-tags">
         <span>Python</span><span>FastAPI</span><span>React</span><span>Vite</span><span>Relate (Neo4j)</span><span>Cypher</span><span>MCP</span>
       </div>
-      <a href="https://github.com/muhammadfisabilillah/neo4j-hackathon" target="_blank" rel="noopener noreferrer" class="project-link">
-        View on GitHub <span class="link-arrow">→</span>
-      </a>
+      <div class="project-links">
+        <a href="https://loom-website-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+          Live Demo <span class="link-arrow">→</span>
+        </a>
+        <a href="https://github.com/muhammadfisabilillah/neo4j-hackathon" target="_blank" rel="noopener noreferrer" class="project-link">
+          View on GitHub <span class="link-arrow">→</span>
+        </a>
+      </div>
     </div>
+
+    <div class="project-card featured">
+      <h3>InovBoyo — DASHCAM SIER Command Center</h3>
+      <span class="year">2026</span>
+      <p>Dashboard command center prototype for monitoring the SIER industrial area, built for Surabaya Innovathon 2026 (SIER-09, Team Duta Telkom, Telkom University Surabaya). Integrates GIS maps (assets, utilities, CCTV, road status, alternative routes), simulated YOLO CCTV detection for flooding, accidents, congestion, and fire, Dijkstra-based routing diversion, and a role-based incident workflow — verified by operators, assigned to a PIC, handled with photo evidence, and approved by the Command Center — with automated reporting.</p>
+      <div class="project-tags">
+        <span>React 19</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS 4</span><span>Zustand</span><span>Vercel</span>
+      </div>
+      <div class="project-links">
+        <a href="https://inovboyo-xnem.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+          Live Demo <span class="link-arrow">→</span>
+        </a>
+        <a href="https://github.com/muhammadfisabilillah/inovboyo" target="_blank" rel="noopener noreferrer" class="project-link">
+          View on GitHub <span class="link-arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card featured">
+      <h3>KB 'Aisyiyah 2 Dau — Website &amp; ECMS</h3>
+      <span class="year">2026</span>
+      <p>Official website for KB 'Aisyiyah 2 Dau (early-childhood school under Pimpinan Cabang 'Aisyiyah Dau, Malang), built on Laravel with a config-driven Extensible CMS. Every text, image, and collection — gallery, articles, staff — is editable from <code>/admin</code> without touching layout code.</p>
+      <div class="project-tags">
+        <span>Laravel</span><span>PHP 8.3</span><span>Tailwind CSS</span><span>MySQL</span>
+      </div>
+      <div class="project-links">
+        <a href="https://grassy-snow-bat-31.hostingersite.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+          Live Demo <span class="link-arrow">→</span>
+        </a>
+        <a href="https://github.com/abahdzanil/pengmas-kbaisyiyah" target="_blank" rel="noopener noreferrer" class="project-link">
+          View on GitHub <span class="link-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="project-toggle">
+    <button type="button" id="more-projects-btn" aria-expanded="false" aria-controls="projects-grid">Show More Projects ↓</button>
   </div>
 </section>
 
@@ -167,29 +210,7 @@
 <section id="in-progress" class="section reveal">
   <div class="section-label">In Progress</div>
   <div class="project-grid">
-    <div class="project-card featured">
-      <h3>Inovboyo — DASHCAM SIER Command Center</h3>
-      <span class="year">2026 · In Progress</span>
-      <p>Prototype dashboard command center for monitoring the SIER industrial area, built for Surabaya Innovathon 2026 (team Duta Telkom, Telkom University Surabaya — SIER-09). Integrates multiple data layers (GIS, CCTV, sensors, assets, traffic) with real-time indicators for congestion, fire, and security risk.</p>
-      <div class="project-tags">
-        <span>React</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>Vercel</span>
-      </div>
-      <a href="https://github.com/muhammadfisabilillah/inovboyo" target="_blank" rel="noopener noreferrer" class="project-link">
-        View on GitHub <span class="link-arrow">→</span>
-      </a>
-    </div>
-
-    <div class="project-card featured">
-      <h3>KB 'Aisyiyah 2 Dau — Website &amp; ECMS</h3>
-      <span class="year">2026 · In Progress</span>
-      <p>Official website for KB 'Aisyiyah 2 Dau (early-childhood school under Pimpinan Cabang 'Aisyiyah Dau, Malang), built on Laravel with a config-driven Extensible CMS. Every text, image, and collection — gallery, articles, staff — is editable from <code>/admin</code> without touching layout code.</p>
-      <div class="project-tags">
-        <span>Laravel</span><span>PHP 8.3</span><span>Tailwind CSS</span><span>MySQL</span>
-      </div>
-      <a href="https://github.com/abahdzanil/pengmas-kbaisyiyah" target="_blank" rel="noopener noreferrer" class="project-link">
-        View on GitHub <span class="link-arrow">→</span>
-      </a>
-    </div>
+    <p class="in-progress-empty">More projects are currently being built — coming soon.</p>
   </div>
 </section>
 
@@ -369,6 +390,16 @@
     <img src="images/gallery/galeri-9.jpeg" alt="Gallery 9">
     <div class="caption">Penghargaan sebagai Anggota terbaik HMSI 2025</div>
 </div>
+
+<div class="gallery-item" onclick="openLightbox('images/gallery/foto pengmas.jpeg')">
+    <img src="images/gallery/foto pengmas.jpeg" alt="Pengabdian masyarakat di KB 'Aisyiyah 2 Dau">
+    <div class="caption">Pengabdian Masyarakat di KB 'Aisyiyah 2 Dau — Malang, 11 Desember 2026</div>
+</div>
+
+<div class="gallery-item" onclick="openLightbox('images/gallery/pengmas2.jpeg')">
+    <img src="images/gallery/pengmas2.jpeg" alt="Kegiatan pengabdian masyarakat di KB 'Aisyiyah 2 Dau">
+    <div class="caption">Pengmas KB 'Aisyiyah 2 Dau — Pendampingan Pengembangan Website Sekolah</div>
+</div>
     </div>
   </div>
 </section>
@@ -404,6 +435,9 @@
                 <span>Predictive Analytics</span>
                 <span>Pandas</span>
                 <span>scikit-learn</span>
+                <span>Decision Tree</span>
+                <span>Random Forest</span>
+                <span>KNN</span>
             </div>
         </div>
 
@@ -412,6 +446,9 @@
             <div class="skill-tags">
                 <span>RAG</span>
                 <span>Google Gemini API</span>
+                <span>Groq API</span>
+                <span>AI Agents</span>
+                <span>MCP (Model Context Protocol)</span>
             </div>
         </div>
 
@@ -428,6 +465,14 @@
                 <span>MySQL</span>
                 <span>Supabase</span>
                 <span>Prisma ORM</span>
+                <span>Laravel</span>
+                <span>FastAPI</span>
+                <span>Vite</span>
+                <span>Zustand</span>
+                <span>SQLite</span>
+                <span>Neo4j</span>
+                <span>Cypher</span>
+                <span>Leaflet</span>
             </div>
         </div>
 
@@ -439,6 +484,18 @@
                 <span>Git</span>
                 <span>GitHub</span>
                 <span>Linux/WSL</span>
+                <span>Vercel</span>
+                <span>Playwright</span>
+            </div>
+        </div>
+
+        <div class="skill-category">
+            <h3>Fundamentals</h3>
+            <div class="skill-tags">
+                <span>Data Structures</span>
+                <span>Algorithms</span>
+                <span>OOP</span>
+                <span>Debugging</span>
             </div>
         </div>
 

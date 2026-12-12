@@ -35,13 +35,36 @@ document.addEventListener('keydown', function (e) {
 // =====================
 // MORE PROJECTS TOGGLE
 // =====================
+// Cards are hidden by JS on load (progressive enhancement: without JS
+// every project stays visible). Change this number to show more/fewer.
+const PROJECTS_INITIALLY_VISIBLE = 4;
+
 const moreProjectsBtn = document.getElementById('more-projects-btn');
-if (moreProjectsBtn) {
+const projectCards = Array.from(document.querySelectorAll('#projects .project-card'));
+const extraProjectCards = projectCards.slice(PROJECTS_INITIALLY_VISIBLE);
+
+if (moreProjectsBtn && extraProjectCards.length > 0) {
+  const setExpanded = (expanded) => {
+    extraProjectCards.forEach(card => {
+      card.classList.toggle('hidden', !expanded);
+      if (expanded) {
+        card.removeAttribute('aria-hidden');
+      } else {
+        card.setAttribute('aria-hidden', 'true');
+      }
+    });
+    moreProjectsBtn.setAttribute('aria-expanded', String(expanded));
+    moreProjectsBtn.textContent = expanded
+      ? 'Show Less ↑'
+      : 'Show More Projects (+' + extraProjectCards.length + ') ↓';
+  };
+
+  setExpanded(false);
   moreProjectsBtn.addEventListener('click', function () {
-    const hiddenCards = document.querySelectorAll('#projects .project-card.hidden');
-    hiddenCards.forEach(card => card.classList.remove('hidden'));
-    this.style.display = 'none';
+    setExpanded(moreProjectsBtn.getAttribute('aria-expanded') !== 'true');
   });
+} else if (moreProjectsBtn) {
+  moreProjectsBtn.style.display = 'none';
 }
 
 // =====================

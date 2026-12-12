@@ -246,6 +246,12 @@ section {
   transform: translateX(3px);
 }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
 /* Featured project card */
 .project-card.featured {
   position: relative;
@@ -272,7 +278,7 @@ section {
 }
 
 .project-toggle {
-  margin-top: 8px;
+  margin-top: 24px;
 }
 
 .project-toggle button {
@@ -291,8 +297,22 @@ section {
   background: #F5F5F5;
 }
 
+.project-toggle button:focus-visible {
+  outline: 2px solid #C8522A;
+  outline-offset: 2px;
+}
+
 .hidden {
   display: none;
+}
+
+.in-progress-empty {
+  font-size: 14px;
+  color: #888;
+}
+
+body.dark .in-progress-empty {
+  color: #999;
 }
 
 /* =====================
