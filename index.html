@@ -14,6 +14,7 @@
   <div class="logo">Abil.</div>
   <ul>
     <li><a href="#projects">Projects</a></li>
+    <li><a href="#awards">Awards</a></li>
     <li><a href="#in-progress">In Progress</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#experience">Experience</a></li>
@@ -151,26 +152,9 @@
     </div>
 
     <div class="project-card featured">
-      <h3>Loom — Local Context Graph for Coding Agents</h3>
-      <span class="year">2026</span>
-      <p>A local context graph that connects code, notes, and agent memories so an AI coding agent retrieves context that actually matters. It ingests the repository, design notes, and past session memories into one embedded graph and answers "given this file or symbol, what context should the agent see next?" — using multi-hop Cypher traversals and vector search over a portable single-file Relate store. Ships with a FastAPI + React web UI and an MCP server exposing <code>context</code>, <code>remember</code>, and <code>search</code> tools.</p>
-      <div class="project-tags">
-        <span>Python</span><span>FastAPI</span><span>React</span><span>Vite</span><span>Relate (Neo4j)</span><span>Cypher</span><span>MCP</span>
-      </div>
-      <div class="project-links">
-        <a href="https://loom-website-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
-          Live Demo <span class="link-arrow">→</span>
-        </a>
-        <a href="https://github.com/muhammadfisabilillah/neo4j-hackathon" target="_blank" rel="noopener noreferrer" class="project-link">
-          View on GitHub <span class="link-arrow">→</span>
-        </a>
-      </div>
-    </div>
-
-    <div class="project-card featured">
       <h3>InovBoyo — DASHCAM SIER Command Center</h3>
       <span class="year">2026</span>
-      <p>Dashboard command center prototype for monitoring the SIER industrial area, built for Surabaya Innovathon 2026 (SIER-09, Team Duta Telkom, Telkom University Surabaya). Integrates GIS maps (assets, utilities, CCTV, road status, alternative routes), simulated YOLO CCTV detection for flooding, accidents, congestion, and fire, Dijkstra-based routing diversion, and a role-based incident workflow — verified by operators, assigned to a PIC, handled with photo evidence, and approved by the Command Center — with automated reporting.</p>
+      <p>Dashboard command center prototype for monitoring the SIER industrial area, built for Surabaya Innovathon 2026 (SIER-09, Team Duta Telkom, Telkom University Surabaya) — <strong>Juara 1, Kategori Permasalahan Industri</strong>. Integrates GIS maps (assets, utilities, CCTV, road status, alternative routes), simulated YOLO CCTV detection for flooding, accidents, congestion, and fire, Dijkstra-based routing diversion, and a role-based incident workflow — verified by operators, assigned to a PIC, handled with photo evidence, and approved by the Command Center — with automated reporting.</p>
       <div class="project-tags">
         <span>React 19</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS 4</span><span>Zustand</span><span>Vercel</span>
       </div>
@@ -206,11 +190,60 @@
   </div>
 </section>
 
+<!-- AWARDS -->
+<section id="awards" class="section reveal">
+  <div class="section-label">Awards — Competition Wins</div>
+
+  <div class="award-card">
+    <div class="award-slideshow" data-award-slideshow>
+      <div class="award-photo" onclick="openLightbox('images/gallery/1.1.jpeg', ['images/gallery/1.1.jpeg', 'images/gallery/2.2.jpeg', 'images/gallery/3.3.jpeg'])">
+        <img class="award-slide is-active is-portrait" src="images/gallery/1.1.jpeg" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom in front of the Telkom University Surabaya sign" />
+        <img class="award-slide" src="images/gallery/2.2.jpeg" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom at BRIDA Surabaya" />
+        <img class="award-slide" src="images/gallery/3.3.jpeg" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom at BRIDA Surabaya holding the certificate" />
+        <button type="button" class="award-nav award-prev" data-award-prev aria-label="Foto sebelumnya">&#8249;</button>
+        <button type="button" class="award-nav award-next" data-award-next aria-label="Foto berikutnya">&#8250;</button>
+        <div class="award-dots">
+          <button type="button" class="award-dot is-active" data-award-dot="0" aria-label="Foto 1 dari 3"></button>
+          <button type="button" class="award-dot" data-award-dot="1" aria-label="Foto 2 dari 3"></button>
+          <button type="button" class="award-dot" data-award-dot="2" aria-label="Foto 3 dari 3"></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="award-detail">
+      <span class="award-badge">Juara 1 · 2026</span>
+      <h3>Surabaya Innovathon 2026</h3>
+      <p class="award-meta">SIER-09 · Kategori Permasalahan Industri · Team Duta Telkom, Telkom University Surabaya · Rp 30.000.000</p>
+      <p>Juara 1 (Kategori Permasalahan Industri) won with <strong>InovBoyo — DASHCAM SIER Command Center</strong>, a dashboard command center prototype for monitoring the SIER industrial area. It integrates GIS maps (assets, utilities, CCTV, road status, alternative routes), simulated YOLO CCTV detection for flooding, accidents, congestion, and fire, Dijkstra-based routing diversion, and a role-based incident workflow with automated reporting.</p>
+      <div class="award-links">
+        <a href="#projects" class="project-link">See the project <span class="link-arrow">→</span></a>
+        <a href="https://inovboyo-xnem.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live Demo <span class="link-arrow">→</span></a>
+        <a href="https://github.com/muhammadfisabilillah/inovboyo" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <span class="link-arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- IN PROGRESS -->
 <section id="in-progress" class="section reveal">
   <div class="section-label">In Progress</div>
   <div class="project-grid">
-    <p class="in-progress-empty">More projects are currently being built — coming soon.</p>
+    <div class="project-card featured">
+      <h3>Loom — Local Context Graph for Coding Agents</h3>
+      <span class="year">2026</span>
+      <p>A local context graph that connects code, notes, and agent memories so an AI coding agent retrieves context that actually matters. It ingests the repository, design notes, and past session memories into one embedded graph and answers "given this file or symbol, what context should the agent see next?" — using multi-hop Cypher traversals and vector search over a portable single-file Relate store. Ships with a FastAPI + React web UI and an MCP server exposing <code>context</code>, <code>remember</code>, and <code>search</code> tools. Currently in further development.</p>
+      <div class="project-tags">
+        <span>Python</span><span>FastAPI</span><span>React</span><span>Vite</span><span>Relate (Neo4j)</span><span>Cypher</span><span>MCP</span>
+      </div>
+      <div class="project-links">
+        <a href="https://loom-website-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+          Live Demo <span class="link-arrow">→</span>
+        </a>
+        <a href="https://github.com/muhammadfisabilillah/neo4j-hackathon" target="_blank" rel="noopener noreferrer" class="project-link">
+          View on GitHub <span class="link-arrow">→</span>
+        </a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -345,61 +378,41 @@
 <!-- GALLERY -->
 <section id="gallery" class="reveal">
   <div class="section-label">Gallery</div>
-  <div class="gallery-grid">
-   <div class="gallery-item" onclick="openLightbox('images/gallery/galeri-1.jpeg')">
-    <img src="images/gallery/galeri-1.jpeg" alt="Gallery 1">
-    <div class="caption">Best Intern Award — Amartha HQ Jakarta</div>
-</div>
 
-<div class="gallery-item" onclick="openLightbox('images/gallery/galeri-2.jpeg')">
-    <img src="images/gallery/galeri-2.jpeg" alt="Gallery 2">
-    <div class="caption">East Java Student Leader Summit</div>
-</div>
-
-<div class="gallery-item" onclick="openLightbox('images/gallery/galeri-3.jpeg')">
-    <img src="images/gallery/galeri-3.jpeg" alt="Gallery 3">
-    <div class="caption">Amartha Microfinance — Team</div>
-</div>
-
-<div class="gallery-item" onclick="openLightbox('images/gallery/galeri-4.jpeg')">
-    <img src="images/gallery/galeri-4.jpeg" alt="Gallery 4">
-    <div class="caption">Kepanitiaan Market Day kampus</div>
-</div>
-
-<div class="gallery-item" onclick="openLightbox('images/gallery/galeri-5.jpeg')">
-    <img src="images/gallery/galeri-5.jpeg" alt="Gallery 5">
-    <div class="caption">Pengabdian Masyarakat — Community Service</div>
-</div>
-
-<div class="gallery-item" onclick="openLightbox('images/gallery/galeri-6.jpeg')">
-    <img src="images/gallery/galeri-6.jpeg" alt="Gallery 6">
-    <div class="caption">Edukasi Keuangan & Literasi Finansial & Teknologi</div>
-</div>
-
-<div class="gallery-item" onclick="openLightbox('images/gallery/galeri-7.jpeg')">
-    <img src="images/gallery/galeri-7.jpeg" alt="Gallery 7">
-    <div class="caption">Penyerahan penghargaan</div>
-</div>
-
-<div class="gallery-item" onclick="openLightbox('images/gallery/galeri-8 .jpeg')">
-    <img src="images/gallery/galeri-8.jpeg" alt="Gallery 8">
-    <div class="caption">Pengesahaan Mahasiswa Baru Tahun 2025</div>
-</div>
-
-<div class="gallery-item" onclick="openLightbox('images/gallery/galeri-9 .jpeg')">
-    <img src="images/gallery/galeri-9.jpeg" alt="Gallery 9">
-    <div class="caption">Penghargaan sebagai Anggota terbaik HMSI 2025</div>
-</div>
-
-<div class="gallery-item" onclick="openLightbox('images/gallery/foto pengmas.jpeg')">
-    <img src="images/gallery/foto pengmas.jpeg" alt="Pengabdian masyarakat di KB 'Aisyiyah 2 Dau">
-    <div class="caption">Pengabdian Masyarakat di KB 'Aisyiyah 2 Dau — Malang, 11 Desember 2026</div>
-</div>
-
-<div class="gallery-item" onclick="openLightbox('images/gallery/pengmas2.jpeg')">
-    <img src="images/gallery/pengmas2.jpeg" alt="Kegiatan pengabdian masyarakat di KB 'Aisyiyah 2 Dau">
-    <div class="caption">Pengmas KB 'Aisyiyah 2 Dau — Pendampingan Pengembangan Website Sekolah</div>
-</div>
+  <div class="gallery-slideshow" data-gallery-slideshow>
+    <div class="gallery-stage" data-gallery-stage title="Klik untuk memperbesar">
+        <img class="gallery-slide is-active" src="images/gallery/galeri-1.jpeg" alt="Gallery 1" data-caption="Best Intern Award — Amartha HQ Jakarta" />
+        <img class="gallery-slide" src="images/gallery/galeri-2.jpeg" alt="Gallery 2" data-caption="East Java Student Leader Summit" />
+        <img class="gallery-slide" src="images/gallery/galeri-3.jpeg" alt="Gallery 3" data-caption="Amartha Microfinance — Team" />
+        <img class="gallery-slide" src="images/gallery/galeri-4.jpeg" alt="Gallery 4" data-caption="Kepanitiaan Market Day kampus" />
+        <img class="gallery-slide" src="images/gallery/galeri-5.jpeg" alt="Gallery 5" data-caption="Pengabdian Masyarakat — Community Service" />
+        <img class="gallery-slide" src="images/gallery/galeri-6.jpeg" alt="Gallery 6" data-caption="Edukasi Keuangan &amp; Literasi Finansial &amp; Teknologi" />
+        <img class="gallery-slide" src="images/gallery/galeri-7.jpeg" alt="Gallery 7" data-caption="Penyerahan penghargaan" />
+        <img class="gallery-slide" src="images/gallery/galeri-8.jpeg" alt="Gallery 8" data-caption="Pengesahaan Mahasiswa Baru Tahun 2025" />
+        <img class="gallery-slide" src="images/gallery/galeri-9.jpeg" alt="Gallery 9" data-caption="Penghargaan sebagai Anggota terbaik HMSI 2025" />
+        <img class="gallery-slide" src="images/gallery/foto pengmas.jpeg" alt="Pengabdian masyarakat di KB 'Aisyiyah 2 Dau" data-caption="Pengabdian Masyarakat di KB &#x27;Aisyiyah 2 Dau — Malang, 11 Desember 2026" />
+        <img class="gallery-slide" src="images/gallery/pengmas2.jpeg" alt="Kegiatan pengabdian masyarakat di KB 'Aisyiyah 2 Dau" data-caption="Pengmas KB &#x27;Aisyiyah 2 Dau — Pendampingan Pengembangan Website Sekolah" />
+        <img class="gallery-slide" src="images/gallery/inovboyo.JPG" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom" data-caption="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom (InovBoyo)" />
+        <img class="gallery-slide" src="images/gallery/inovboyo1.JPG" alt="Juara 1 Surabaya Innovathon 2026 di BRIDA Surabaya" data-caption="Juara 1 Surabaya Innovathon 2026 — Kategori Permasalahan Industri, BRIDA Surabaya" />
+      <button type="button" class="gallery-nav gallery-prev" data-gallery-prev aria-label="Foto sebelumnya">&#8249;</button>
+      <button type="button" class="gallery-nav gallery-next" data-gallery-next aria-label="Foto berikutnya">&#8250;</button>
+      <span class="gallery-counter" data-gallery-counter>1 / 13</span>
+    </div>
+    <p class="gallery-caption" data-gallery-caption>Best Intern Award — Amartha HQ Jakarta</p>
+    <div class="gallery-thumbs">
+        <button type="button" class="gallery-thumb is-active" data-gallery-thumb="0" aria-label="Foto 1: Best Intern Award — Amartha HQ Jakarta"><img src="images/gallery/galeri-1.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="1" aria-label="Foto 2: East Java Student Leader Summit"><img src="images/gallery/galeri-2.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="2" aria-label="Foto 3: Amartha Microfinance — Team"><img src="images/gallery/galeri-3.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="3" aria-label="Foto 4: Kepanitiaan Market Day kampus"><img src="images/gallery/galeri-4.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="4" aria-label="Foto 5: Pengabdian Masyarakat — Community Service"><img src="images/gallery/galeri-5.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="5" aria-label="Foto 6: Edukasi Keuangan &amp; Literasi Finansial &amp; Teknologi"><img src="images/gallery/galeri-6.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="6" aria-label="Foto 7: Penyerahan penghargaan"><img src="images/gallery/galeri-7.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="7" aria-label="Foto 8: Pengesahaan Mahasiswa Baru Tahun 2025"><img src="images/gallery/galeri-8.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="8" aria-label="Foto 9: Penghargaan sebagai Anggota terbaik HMSI 2025"><img src="images/gallery/galeri-9.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="9" aria-label="Foto 10: Pengabdian Masyarakat di KB &#x27;Aisyiyah 2 Dau — Malang, 11 Desember 2026"><img src="images/gallery/foto pengmas.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="10" aria-label="Foto 11: Pengmas KB &#x27;Aisyiyah 2 Dau — Pendampingan Pengembangan Website Sekolah"><img src="images/gallery/pengmas2.jpeg" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="11" aria-label="Foto 12: Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom (InovBoyo)"><img src="images/gallery/inovboyo.JPG" alt="" loading="lazy" /></button>
+        <button type="button" class="gallery-thumb" data-gallery-thumb="12" aria-label="Foto 13: Juara 1 Surabaya Innovathon 2026 — Kategori Permasalahan Industri, BRIDA Surabaya"><img src="images/gallery/inovboyo1.JPG" alt="" loading="lazy" /></button>
     </div>
   </div>
 </section>
