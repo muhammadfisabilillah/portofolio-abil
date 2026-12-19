@@ -733,43 +733,98 @@ body.dark .gallery-thumb { background: #161616; }
 .skills-container{
     display:grid;
     grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:32px 40px;
+    gap:20px;
+    align-items:start;
+}
+
+.skill-category{
+  background:#fff;
+  border:1px solid #E5E5E5;
+  border-radius:12px;
+  padding:22px 24px;
+  transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.skill-category:hover{
+  transform:translateY(-2px);
+  border-color:#D8D8D8;
+  box-shadow:0 6px 16px rgba(0,0,0,.06);
+}
+
+.skill-category-wide{
+  grid-column:1 / -1;
+}
+
+.skill-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  border-bottom:1px solid #F0F0F0;
+  padding-bottom:12px;
+  margin-bottom:16px;
 }
 
 .skill-category h3{
-  font-size:18px;
+  font-size:15px;
   font-weight:600;
-  margin-bottom:14px;
+  letter-spacing:.01em;
   color:#111;
+}
+
+.skill-count{
+  flex-shrink:0;
+  font-size:12px;
+  font-weight:600;
+  color:#888;
+  background:#F5F5F5;
+  border-radius:999px;
+  padding:3px 10px;
+  line-height:1.4;
 }
 
 .skill-tags{
   display:flex;
   flex-wrap:wrap;
-  gap:10px;
+  gap:8px;
 }
 
 .skill-tags span{
   display:inline-flex;
   align-items:center;
-  padding:8px 16px;
-  background:#fff;
+  padding:5px 12px;
+  background:#FAFAFA;
   border:1px solid #E5E5E5;
   border-radius:999px;
   font-size:13px;
   font-weight:500;
   color:#444;
-  transition:all .25s ease;
+  transition:background .2s ease, color .2s ease, transform .2s ease;
 }
 
 .skill-tags span:hover{
-
     background:#111;
-
     color:#fff;
+    transform:translateY(-1px);
+}
 
-    transform:translateY(-2px);
+body.dark .skill-category{
+  background:#111;
+  border-color:#222;
+}
+body.dark .skill-category:hover{
+  border-color:#333;
+  box-shadow:0 6px 16px rgba(0,0,0,.4);
+}
+body.dark .skill-head{ border-bottom-color:#222; }
+body.dark .skill-count{
+  background:#1C1C1C;
+  color:#aaa;
+}
 
+@media (max-width: 768px) {
+  .skills-container{ grid-template-columns:1fr; }
+  .skill-category{ padding:18px 20px; }
 }
 
 /* =====================
