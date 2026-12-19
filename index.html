@@ -13,36 +13,39 @@
 <nav>
   <div class="logo">Abil.</div>
   <ul>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#awards">Awards</a></li>
-    <li><a href="#in-progress">In Progress</a></li>
-    <li><a href="#publications">Publications</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#gallery">Gallery</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+    <li><a href="#awards" data-i18n="nav.awards">Awards</a></li>
+    <li><a href="#in-progress" data-i18n="nav.inProgress">In Progress</a></li>
+    <li><a href="#publications" data-i18n="nav.publications">Publications</a></li>
+    <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+    <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+    <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+    <li><a href="#certificates" data-i18n="nav.certificates">Certificates</a></li>
     <li><a href="#hki">HKI</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
   </ul>
-  <button id="theme-toggle" class="theme-toggle" aria-label="Ganti mode gelap/terang">🌙</button>
+  <div class="nav-actions">
+    <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch language / Ganti bahasa">EN</button>
+    <button id="theme-toggle" class="theme-toggle" data-i18n-attr="aria-label:theme.aria" aria-label="Toggle dark/light mode">🌙</button>
+  </div>
 </nav>
 
 <!-- HERO -->
 <section id="hero" class="reveal">
   <div class="hero-text">
-    <div class="tag">Portfolio — Muhammad Fisabilillah</div>
-    <h1>Information Systems Student |<br><span>AI & Full-Stack Developer</span></h1>
-    <p>Information Systems student at Telkom University Surabaya building AI-powered applications and full-stack web products. Currently enrolled in the GCI World 2026 course by Matsuo Laboratory (Python, statistics, machine learning).</p>
+    <div class="tag" data-i18n="hero.tag">Portfolio — Muhammad Fisabilillah</div>
+    <h1 data-i18n-html="hero.title">Information Systems Student |<br><span>AI &amp; Full-Stack Developer</span></h1>
+    <p data-i18n="hero.desc">Information Systems student at Telkom University Surabaya building AI-powered applications and full-stack web products. Currently enrolled in the GCI World 2026 course by Matsuo Laboratory (Python, statistics, machine learning).</p>
     <div class="links">
-    <a href="#experience" class="btn-primary">
+    <a href="#experience" class="btn-primary" data-i18n="hero.experienceBtn">
         See My Experience
     </a>
 
-    <a href="files/Muhammad Fisabilillah-new-resume.pdf" download class="btn-secondary">
+    <a href="files/Muhammad Fisabilillah-new-resume.pdf" download class="btn-secondary" data-i18n="hero.cvBtn">
         Download CV
     </a>
 
-    <a href="files/Portfolio_Muhammad_Fisabilillah.pdf" target="_blank" class="btn-secondary">
+    <a href="files/Portfolio_Muhammad_Fisabilillah.pdf" target="_blank" class="btn-secondary" data-i18n="hero.portfolioBtn">
         Portfolio
   </a>
     <a href="https://www.linkedin.com/in/muhammad-fisabilillah-0b3103287/"
@@ -59,42 +62,42 @@
 </div>
   </div>
   <div class="hero-images">
-    <img src="images/hero/hero-1.jpeg" alt="Hero Image 1" />
-    <img src="images/hero/hero-2.jpeg" alt="Hero Image 2" />
-    <img src="images/hero/hero-3.jpeg" alt="Hero Image 3" />
+    <img src="images/hero/hero-1.jpeg" alt="Hero Image 1" data-i18n-attr="alt:hero.alt1" />
+    <img src="images/hero/hero-2.jpeg" alt="Hero Image 2" data-i18n-attr="alt:hero.alt2" />
+    <img src="images/hero/hero-3.jpeg" alt="Hero Image 3" data-i18n-attr="alt:hero.alt3" />
   </div>
 </section>
 
 <!-- ABOUT -->
 <section id="about" class="section reveal">
-  <div class="section-label">About Me</div>
+  <div class="section-label" data-i18n="about.label">About Me</div>
 
   <div class="about-summary">
     <img src="images/gallery/about.jpeg" alt="Muhammad Fisabilillah" class="about-photo">
     <h2>Muhammad Fisabilillah</h2>
-    <p class="about-subtitle">Information Systems Student — AI &amp; Full-Stack Developer</p>
+    <p class="about-subtitle" data-i18n="about.subtitle">Information Systems Student — AI &amp; Full-Stack Developer</p>
 
-    <p>I'm an Information Systems student at Telkom University Surabaya focused on AI and Full-Stack Development. I build real, useful applications — from public information systems to e-commerce and AI agents for fraud detection.</p>
+    <p data-i18n="about.p1">I'm an Information Systems student at Telkom University Surabaya focused on AI and Full-Stack Development. I build real, useful applications — from public information systems to e-commerce and AI agents for fraud detection.</p>
 
-    <p>Outside of code, I'm active in campus organizations, social activities, and business administration journal writing. I believe technology is most valuable when it solves real problems in society.</p>
+    <p data-i18n="about.p2">Outside of code, I'm active in campus organizations, social activities, and business administration journal writing. I believe technology is most valuable when it solves real problems in society.</p>
 
     <div class="about-stats-inline">
-      <div><strong>400+</strong><span>MSME partners educated</span></div>
-      <div><strong>7+</strong><span>work experiences</span></div>
-      <div><strong>9+</strong><span>certificates &amp; awards</span></div>
-      <div><strong>3.70 / 4.00</strong><span>GPA</span></div>
+      <div><strong>400+</strong><span data-i18n="about.stat1">MSME partners educated</span></div>
+      <div><strong>7+</strong><span data-i18n="about.stat2">work experiences</span></div>
+      <div><strong>9+</strong><span data-i18n="about.stat3">certificates &amp; awards</span></div>
+      <div><strong>3.70 / 4.00</strong><span data-i18n="about.stat4">GPA</span></div>
     </div>
   </div>
 </section>
 
 <!-- PROJECTS -->
 <section id="projects" class="section reveal">
-  <div class="section-label">Projects</div>
+  <div class="section-label" data-i18n="nav.projects">Projects</div>
   <div class="project-grid" id="projects-grid">
     <div class="project-card featured">
       <h3>Visual Portfolio</h3>
       <span class="year">2026</span>
-      <p>A modern, responsive photography/visual portfolio website showcasing creative work with smooth animations and optimized image galleries. Built with Next.js and deployed on Vercel.</p>
+      <p data-i18n="proj.visual.desc">A modern, responsive photography/visual portfolio website showcasing creative work with smooth animations and optimized image galleries. Built with Next.js and deployed on Vercel.</p>
       <div class="project-tags">
         <span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vercel</span>
       </div>
@@ -106,7 +109,7 @@
     <div class="project-card featured">
       <h3>SIGAP (Sistem Informasi Gerak Aduan Publik)</h3>
       <span class="year">2025</span>
-      <p>A Progressive Web App (PWA) for public complaint reporting in Surabaya. Features real-time status tracking, community upvoting for priority escalation, GPS-based location detection, interactive maps (Leaflet), and role-based access for citizens, admins, and district officers. Built by a 5-person team using Scrum.</p>
+      <p data-i18n="proj.sigap.desc">A Progressive Web App (PWA) for public complaint reporting in Surabaya. Features real-time status tracking, community upvoting for priority escalation, GPS-based location detection, interactive maps (Leaflet), and role-based access for citizens, admins, and district officers. Built by a 5-person team using Scrum.</p>
       <div class="project-tags">
         <span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Prisma</span><span>Supabase (PostgreSQL)</span><span>Leaflet</span><span>PWA</span>
       </div>
@@ -116,9 +119,9 @@
     </div>
 
     <div class="project-card featured">
-      <h3>DUA FARM — E-Commerce & Automated Bookkeeping Web App</h3>
+      <h3 data-i18n="proj.duafarm.title">DUA FARM — E-Commerce &amp; Automated Bookkeeping Web App</h3>
       <span class="year">2026</span>
-      <p>An integrated e-commerce platform for an SME with a dynamic WhatsApp checkout and real-time automated bookkeeping via the Google Sheets API.</p>
+      <p data-i18n="proj.duafarm.desc">An integrated e-commerce platform for an SME with a dynamic WhatsApp checkout and real-time automated bookkeeping via the Google Sheets API.</p>
       <div class="project-tags">
         <span>Next.js</span><span>TypeScript</span><span>Zustand</span><span>Google Sheets API</span>
       </div>
@@ -130,7 +133,7 @@
     <div class="project-card featured">
       <h3>ScamPilot AI — Hackathon Remote Control Investigation Agent</h3>
       <span class="year">2026</span>
-      <p>An AI-powered scam triage agent built for the "Remote Control AI" hackathon. Paste a suspicious message and it redacts PII, extracts risk indicators, scores deterministically, investigates linked URLs with a headless browser (Playwright), and generates evidence-backed explanations via Groq — all with human-in-the-loop control. Includes local investigation history and copy-ready report drafts.</p>
+      <p data-i18n="proj.scam.desc">An AI-powered scam triage agent built for the "Remote Control AI" hackathon. Paste a suspicious message and it redacts PII, extracts risk indicators, scores deterministically, investigates linked URLs with a headless browser (Playwright), and generates evidence-backed explanations via Groq — all with human-in-the-loop control. Includes local investigation history and copy-ready report drafts.</p>
       <div class="project-tags">
         <span>Next.js 15</span><span>TypeScript</span><span>Tailwind CSS</span><span>Prisma</span><span>SQLite</span><span>Groq</span><span>Playwright</span><span>Zod</span>
       </div>
@@ -142,7 +145,7 @@
     <div class="project-card featured">
       <h3>Code for Change — BudayaKita</h3>
       <span class="year">2026</span>
-      <p>A civic-tech web platform that preserves and promotes Indonesian culture. Built as part of the Code for Change initiative, it presents cultural content in a modern, accessible interface designed for community participation.</p>
+      <p data-i18n="proj.budaya.desc">A civic-tech web platform that preserves and promotes Indonesian culture. Built as part of the Code for Change initiative, it presents cultural content in a modern, accessible interface designed for community participation.</p>
       <div class="project-tags">
         <span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vercel</span>
       </div>
@@ -154,7 +157,7 @@
     <div class="project-card featured">
       <h3>InovBoyo — DASHCAM SIER Command Center</h3>
       <span class="year">2026</span>
-      <p>Dashboard command center prototype for monitoring the SIER industrial area, built for Surabaya Innovathon 2026 (SIER-09, Team Duta Telkom, Telkom University Surabaya) — <strong>Juara 1, Kategori Permasalahan Industri</strong>. Integrates GIS maps (assets, utilities, CCTV, road status, alternative routes), simulated YOLO CCTV detection for flooding, accidents, congestion, and fire, Dijkstra-based routing diversion, and a role-based incident workflow — verified by operators, assigned to a PIC, handled with photo evidence, and approved by the Command Center — with automated reporting.</p>
+      <p data-i18n-html="proj.inov.desc">Dashboard command center prototype for monitoring the SIER industrial area, built for Surabaya Innovathon 2026 (SIER-09, Team Duta Telkom, Telkom University Surabaya) — <strong>Juara 1, Kategori Permasalahan Industri</strong>. Integrates GIS maps (assets, utilities, CCTV, road status, alternative routes), simulated YOLO CCTV detection for flooding, accidents, congestion, and fire, Dijkstra-based routing diversion, and a role-based incident workflow — verified by operators, assigned to a PIC, handled with photo evidence, and approved by the Command Center — with automated reporting.</p>
       <div class="project-tags">
         <span>React 19</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS 4</span><span>Zustand</span><span>Vercel</span>
       </div>
@@ -162,7 +165,7 @@
         <a href="https://inovboyo-xnem.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
           Live Demo <span class="link-arrow">→</span>
         </a>
-        <a href="https://github.com/muhammadfisabilillah/inovboyo" target="_blank" rel="noopener noreferrer" class="project-link">
+        <a href="https://github.com/muhammadfisabilillah/inovboyo" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n-html="links.github">
           View on GitHub <span class="link-arrow">→</span>
         </a>
       </div>
@@ -171,7 +174,7 @@
     <div class="project-card featured">
       <h3>KB 'Aisyiyah 2 Dau — Website &amp; ECMS</h3>
       <span class="year">2026</span>
-      <p>Official website for KB 'Aisyiyah 2 Dau (early-childhood school under Pimpinan Cabang 'Aisyiyah Dau, Malang), built on Laravel with a config-driven Extensible CMS. Every text, image, and collection — gallery, articles, staff — is editable from <code>/admin</code> without touching layout code.</p>
+      <p data-i18n-html="proj.kb.desc">Official website for KB 'Aisyiyah 2 Dau (early-childhood school under Pimpinan Cabang 'Aisyiyah Dau, Malang), built on Laravel with a config-driven Extensible CMS. Every text, image, and collection — gallery, articles, staff — is editable from <code>/admin</code> without touching layout code.</p>
       <div class="project-tags">
         <span>Laravel</span><span>PHP 8.3</span><span>Tailwind CSS</span><span>MySQL</span>
       </div>
@@ -179,7 +182,7 @@
         <a href="https://grassy-snow-bat-31.hostingersite.com/" target="_blank" rel="noopener noreferrer" class="project-link">
           Live Demo <span class="link-arrow">→</span>
         </a>
-        <a href="https://github.com/abahdzanil/pengmas-kbaisyiyah" target="_blank" rel="noopener noreferrer" class="project-link">
+        <a href="https://github.com/abahdzanil/pengmas-kbaisyiyah" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n-html="links.github">
           View on GitHub <span class="link-arrow">→</span>
         </a>
       </div>
@@ -192,31 +195,31 @@
 
 <!-- AWARDS -->
 <section id="awards" class="section reveal">
-  <div class="section-label">Awards — Competition Wins</div>
+  <div class="section-label" data-i18n="awards.label">Awards — Competition Wins</div>
 
   <div class="award-card">
     <div class="award-slideshow" data-award-slideshow>
       <div class="award-photo" onclick="openLightbox('images/gallery/1.1.jpeg', ['images/gallery/1.1.jpeg', 'images/gallery/2.2.jpeg', 'images/gallery/3.3.jpeg'])">
-        <img class="award-slide is-active is-portrait" src="images/gallery/1.1.jpeg" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom in front of the Telkom University Surabaya sign" />
-        <img class="award-slide" src="images/gallery/2.2.jpeg" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom at BRIDA Surabaya" />
-        <img class="award-slide" src="images/gallery/3.3.jpeg" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom at BRIDA Surabaya holding the certificate" />
-        <button type="button" class="award-nav award-prev" data-award-prev aria-label="Foto sebelumnya">&#8249;</button>
-        <button type="button" class="award-nav award-next" data-award-next aria-label="Foto berikutnya">&#8250;</button>
+        <img class="award-slide is-active is-portrait" src="images/gallery/1.1.jpeg" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom in front of the Telkom University Surabaya sign" data-i18n-attr="alt:award.alt1" />
+        <img class="award-slide" src="images/gallery/2.2.jpeg" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom at BRIDA Surabaya" data-i18n-attr="alt:award.alt2" />
+        <img class="award-slide" src="images/gallery/3.3.jpeg" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom at BRIDA Surabaya holding the certificate" data-i18n-attr="alt:award.alt3" />
+        <button type="button" class="award-nav award-prev" data-award-prev aria-label="Previous photo" data-i18n-attr="aria-label:award.prev">&#8249;</button>
+        <button type="button" class="award-nav award-next" data-award-next aria-label="Next photo" data-i18n-attr="aria-label:award.next">&#8250;</button>
         <div class="award-dots">
-          <button type="button" class="award-dot is-active" data-award-dot="0" aria-label="Foto 1 dari 3"></button>
-          <button type="button" class="award-dot" data-award-dot="1" aria-label="Foto 2 dari 3"></button>
-          <button type="button" class="award-dot" data-award-dot="2" aria-label="Foto 3 dari 3"></button>
+          <button type="button" class="award-dot is-active" data-award-dot="0" aria-label="Photo 1 of 3" data-i18n-attr="aria-label:award.dot1"></button>
+          <button type="button" class="award-dot" data-award-dot="1" aria-label="Photo 2 of 3" data-i18n-attr="aria-label:award.dot2"></button>
+          <button type="button" class="award-dot" data-award-dot="2" aria-label="Photo 3 of 3" data-i18n-attr="aria-label:award.dot3"></button>
         </div>
       </div>
     </div>
 
     <div class="award-detail">
-      <span class="award-badge">Juara 1 · 2026</span>
+      <span class="award-badge" data-i18n="award.badge">1st Place · 2026</span>
       <h3>Surabaya Innovathon 2026</h3>
-      <p class="award-meta">SIER-09 · Kategori Permasalahan Industri · Team Duta Telkom, Telkom University Surabaya · Rp 30.000.000</p>
-      <p>Juara 1 (Kategori Permasalahan Industri) won with <strong>InovBoyo — DASHCAM SIER Command Center</strong>, a dashboard command center prototype for monitoring the SIER industrial area. It integrates GIS maps (assets, utilities, CCTV, road status, alternative routes), simulated YOLO CCTV detection for flooding, accidents, congestion, and fire, Dijkstra-based routing diversion, and a role-based incident workflow with automated reporting.</p>
+      <p class="award-meta" data-i18n="award.meta">SIER-09 · Industrial Problems Category · Team Duta Telkom, Telkom University Surabaya</p>
+      <p data-i18n-html="award.desc">1st Place (Industrial Problems Category) won with <strong>InovBoyo — DASHCAM SIER Command Center</strong>, a dashboard command center prototype for monitoring the SIER industrial area. It integrates GIS maps (assets, utilities, CCTV, road status, alternative routes), simulated YOLO CCTV detection for flooding, accidents, congestion, and fire, Dijkstra-based routing diversion, and a role-based incident workflow with automated reporting.</p>
       <div class="award-links">
-        <a href="#projects" class="project-link">See the project <span class="link-arrow">→</span></a>
+        <a href="#projects" class="project-link" data-i18n-html="award.seeProject">See the project <span class="link-arrow">→</span></a>
         <a href="https://inovboyo-xnem.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">Live Demo <span class="link-arrow">→</span></a>
         <a href="https://github.com/muhammadfisabilillah/inovboyo" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <span class="link-arrow">→</span></a>
       </div>
@@ -226,12 +229,12 @@
 
 <!-- IN PROGRESS -->
 <section id="in-progress" class="section reveal">
-  <div class="section-label">In Progress</div>
+  <div class="section-label" data-i18n="nav.inProgress">In Progress</div>
   <div class="project-grid">
     <div class="project-card featured">
       <h3>Loom — Local Context Graph for Coding Agents</h3>
       <span class="year">2026</span>
-      <p>A local context graph that connects code, notes, and agent memories so an AI coding agent retrieves context that actually matters. It ingests the repository, design notes, and past session memories into one embedded graph and answers "given this file or symbol, what context should the agent see next?" — using multi-hop Cypher traversals and vector search over a portable single-file Relate store. Ships with a FastAPI + React web UI and an MCP server exposing <code>context</code>, <code>remember</code>, and <code>search</code> tools. Currently in further development.</p>
+      <p data-i18n-html="proj.loom.desc">A local context graph that connects code, notes, and agent memories so an AI coding agent retrieves context that actually matters. It ingests the repository, design notes, and past session memories into one embedded graph and answers "given this file or symbol, what context should the agent see next?" — using multi-hop Cypher traversals and vector search over a portable single-file Relate store. Ships with a FastAPI + React web UI and an MCP server exposing <code>context</code>, <code>remember</code>, and <code>search</code> tools. Currently in further development.</p>
       <div class="project-tags">
         <span>Python</span><span>FastAPI</span><span>React</span><span>Vite</span><span>Relate (Neo4j)</span><span>Cypher</span><span>MCP</span>
       </div>
@@ -239,7 +242,7 @@
         <a href="https://loom-website-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
           Live Demo <span class="link-arrow">→</span>
         </a>
-        <a href="https://github.com/muhammadfisabilillah/neo4j-hackathon" target="_blank" rel="noopener noreferrer" class="project-link">
+        <a href="https://github.com/muhammadfisabilillah/neo4j-hackathon" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n-html="links.github">
           View on GitHub <span class="link-arrow">→</span>
         </a>
       </div>
@@ -249,31 +252,31 @@
 
 <!-- PUBLICATIONS -->
 <section id="publications" class="section reveal">
-  <div class="section-label">Publications</div>
+  <div class="section-label" data-i18n="nav.publications">Publications</div>
   <div class="publication-card">
-    <h3>Analysis of the Financing Eligibility Assessment Business Process Using the Business Process Improvement (BPI) Method</h3>
-    <p class="pub-meta">Jurnal Administrasi Bisnis, Vol. 15, No. 2, September 2026, pp. 157-171</p>
+    <h3 data-i18n="pub.title">Analysis of the Financing Eligibility Assessment Business Process Using the Business Process Improvement (BPI) Method</h3>
+    <p class="pub-meta" data-i18n="pub.meta">Jurnal Administrasi Bisnis, Vol. 15, No. 2, September 2026, pp. 157-171</p>
     <p class="pub-authors">Muhammad Fisabilillah, Shinta Devi Arsy Zelika, Raulia Riski</p>
-    <p>First-author study modeling the As-Is process with BPMN 2.0 and redesigning it using Business Process Improvement (BPI) at PT Amartha Mikro Fintek.</p>
+    <p data-i18n="pub.desc">First-author study modeling the As-Is process with BPMN 2.0 and redesigning it using Business Process Improvement (BPI) at PT Amartha Mikro Fintek.</p>
     <p class="pub-doi">DOI: 10.14710/jab.v15i2.88793</p>
-    <a href="https://ejournal.undip.ac.id/index.php/janis/article/view/88793" class="pub-button" target="_blank" rel="noopener noreferrer">Read article <span class="pub-arrow">→</span></a>
+    <a href="https://ejournal.undip.ac.id/index.php/janis/article/view/88793" class="pub-button" target="_blank" rel="noopener noreferrer" data-i18n-html="pub.read">Read article <span class="pub-arrow">→</span></a>
   </div>
 </section>
 
 <!-- EXPERIENCE -->
 <section id="experience" class="reveal">
-  <div class="section-label">Work Experience</div>
+  <div class="section-label" data-i18n="exp.label">Work Experience</div>
 
   <div class="exp-item">
     <div class="exp-meta">
       <div class="company">Telkom University</div>
-      <div class="period">Aug 2026 – Present</div>
+      <div class="period" data-i18n="period.aug26Present">Aug 2026 – Present</div>
     </div>
     <div class="exp-detail">
-      <div class="role">Teaching Assistant — Web Application Development Lab</div>
+      <div class="role" data-i18n="exp.ta.role">Teaching Assistant — Web Application Development Lab</div>
       <ul>
-        <li>Lead weekly lab sessions on JavaScript and PHP/MySQL for undergraduate Information Systems students</li>
-        <li>Prepare lab modules, grade assignments, and give code feedback</li>
+        <li data-i18n="exp.ta.b1">Lead weekly lab sessions on JavaScript and PHP/MySQL for undergraduate Information Systems students</li>
+        <li data-i18n="exp.ta.b2">Prepare lab modules, grade assignments, and give code feedback</li>
       </ul>
     </div>
   </div>
@@ -284,10 +287,10 @@
       <div class="period">Sep 2025 – Jan 2026</div>
     </div>
     <div class="exp-detail">
-      <div class="role">Human Capital Intern</div>
+      <div class="role" data-i18n="exp.fyp.role">Human Capital Intern</div>
       <ul>
-        <li>Supported recruitment including CV screening and candidate interviews</li>
-        <li>Monitored team performance and prepared internal evaluations</li>
+        <li data-i18n="exp.fyp.b1">Supported recruitment including CV screening and candidate interviews</li>
+        <li data-i18n="exp.fyp.b2">Monitored team performance and prepared internal evaluations</li>
       </ul>
     </div>
   </div>
@@ -295,13 +298,13 @@
   <div class="exp-item">
     <div class="exp-meta">
       <div class="company">Ray White</div>
-      <div class="period">May 2025 – Jan 2026</div>
+      <div class="period" data-i18n="period.may25Jan26">May 2025 – Jan 2026</div>
     </div>
     <div class="exp-detail">
       <div class="role">Executive Marketing</div>
       <ul>
-        <li>Built relationships with 50+ property vendors and clients</li>
-        <li>Managed property marketing via social media and internal listings</li>
+        <li data-i18n="exp.rw.b1">Built relationships with 50+ property vendors and clients</li>
+        <li data-i18n="exp.rw.b2">Managed property marketing via social media and internal listings</li>
       </ul>
     </div>
   </div>
@@ -312,10 +315,10 @@
       <div class="period">Jul 2025 – Sep 2025</div>
     </div>
     <div class="exp-detail">
-      <div class="role">Financial Literacy Volunteer</div>
+      <div class="role" data-i18n="exp.am.role">Financial Literacy Volunteer</div>
       <ul>
-        <li>Delivered financial literacy education to 400+ MSME partners</li>
-        <li>Off-Campus Internship Award (Top 10 Best Intern), Telkom University Surabaya</li>
+        <li data-i18n="exp.am.b1">Delivered financial literacy education to 400+ MSME partners</li>
+        <li data-i18n="exp.am.b2">Off-Campus Internship Award (Top 10 Best Intern), Telkom University Surabaya</li>
       </ul>
     </div>
   </div>
@@ -323,27 +326,27 @@
   <div class="exp-item">
     <div class="exp-meta">
       <div class="company">Valoz.id</div>
-      <div class="period">Sep 2025 – Present</div>
+      <div class="period" data-i18n="period.sep25Present">Sep 2025 – Present</div>
     </div>
     <div class="exp-detail">
-      <div class="role">Founder & Brand Manager</div>
+      <div class="role" data-i18n="exp.valoz.role">Founder &amp; Brand Manager</div>
       <ul>
-        <li>Developed brand identity and digital communication strategy</li>
-        <li>Created and managed social media content to grow engagement</li>
+        <li data-i18n="exp.valoz.b1">Developed brand identity and digital communication strategy</li>
+        <li data-i18n="exp.valoz.b2">Created and managed social media content to grow engagement</li>
       </ul>
     </div>
   </div>
 
   <div class="exp-item">
     <div class="exp-meta">
-      <div class="company">Blitzambiz.id & PT Sirah Kalafi</div>
-      <div class="period">Oct 2025 – Dec 2025</div>
+      <div class="company">Blitzambiz.id &amp; PT Sirah Kalafi</div>
+      <div class="period" data-i18n="period.octDec25">Oct 2025 – Dec 2025</div>
     </div>
     <div class="exp-detail">
-      <div class="role">Telemarketing Intern (WFH)</div>
+      <div class="role" data-i18n="exp.blitz.role">Telemarketing Intern (WFH)</div>
       <ul>
-        <li>Conducted outbound telemarketing across multiple campaigns</li>
-        <li>Managed lead follow-up and basic sales performance reporting</li>
+        <li data-i18n="exp.blitz.b1">Conducted outbound telemarketing across multiple campaigns</li>
+        <li data-i18n="exp.blitz.b2">Managed lead follow-up and basic sales performance reporting</li>
       </ul>
     </div>
   </div>
@@ -351,13 +354,13 @@
   <div class="exp-item">
     <div class="exp-meta">
       <div class="company">HMSI Telkom University</div>
-      <div class="period">May 2025 – Dec 2025</div>
+      <div class="period" data-i18n="period.mayDec25">May 2025 – Dec 2025</div>
     </div>
     <div class="exp-detail">
-      <div class="role">Public Relations</div>
+      <div class="role" data-i18n="exp.hmsi.role">Public Relations</div>
       <ul>
-        <li>Managed internal & external communication for HMSI activities</li>
-        <li>Handled social media content and event publications</li>
+        <li data-i18n="exp.hmsi.b1">Managed internal &amp; external communication for HMSI activities</li>
+        <li data-i18n="exp.hmsi.b2">Handled social media content and event publications</li>
       </ul>
     </div>
   </div>
@@ -365,37 +368,37 @@
 
 <!-- EDUCATION -->
 <section id="education" class="reveal">
-  <div class="section-label">Education</div>
+  <div class="section-label" data-i18n="edu.label">Education</div>
   <div class="edu-item">
     <h3>Telkom University Surabaya</h3>
-    <p>Bachelor's Degree — Information Systems</p>
-    <p class="gci-note">GCI World 2026 — Matsuo Laboratory (currently enrolled)</p>
-    <p class="gpa">GPA 3.70 / 4.00 · 2024 – Present</p>
-    <p class="note">Developed academic projects in Artificial Intelligence, Data Mining, System Analysis, and Dashboard Development.Award Internship by Amartha Mikro Fintek for outstanding contribution during the Amartha Microfinance internship.Developed AI-powered applications, including a Retrieval-Augmented Generation (RAG) chatbot for academic services.Participated in LUMINA Coder Competition, Telkom University Surabaya (2024).</p>
+    <p data-i18n="edu.degree">Bachelor's Degree — Information Systems</p>
+    <p class="gci-note" data-i18n="edu.gci">GCI World 2026 — Matsuo Laboratory (currently enrolled)</p>
+    <p class="gpa" data-i18n="edu.gpa">GPA 3.70 / 4.00 · 2024 – Present</p>
+    <p class="note" data-i18n="edu.note">Developed academic projects in Artificial Intelligence, Data Mining, System Analysis, and Dashboard Development. Award Internship by Amartha Mikro Fintek for outstanding contribution during the Amartha Microfinance internship. Developed AI-powered applications, including a Retrieval-Augmented Generation (RAG) chatbot for academic services. Participated in LUMINA Coder Competition, Telkom University Surabaya (2024).</p>
   </div>
 </section>
 
 <!-- GALLERY -->
 <section id="gallery" class="reveal">
-  <div class="section-label">Gallery</div>
+  <div class="section-label" data-i18n="nav.gallery">Gallery</div>
 
   <div class="gallery-slideshow" data-gallery-slideshow>
-    <div class="gallery-stage" data-gallery-stage title="Klik untuk memperbesar">
-        <img class="gallery-slide is-active" src="images/gallery/galeri-1.jpeg" alt="Gallery 1" data-caption="Best Intern Award — Amartha HQ Jakarta" />
-        <img class="gallery-slide" src="images/gallery/galeri-2.jpeg" alt="Gallery 2" data-caption="East Java Student Leader Summit" />
-        <img class="gallery-slide" src="images/gallery/galeri-3.jpeg" alt="Gallery 3" data-caption="Amartha Microfinance — Team" />
-        <img class="gallery-slide" src="images/gallery/galeri-4.jpeg" alt="Gallery 4" data-caption="Kepanitiaan Market Day kampus" />
-        <img class="gallery-slide" src="images/gallery/galeri-5.jpeg" alt="Gallery 5" data-caption="Pengabdian Masyarakat — Community Service" />
-        <img class="gallery-slide" src="images/gallery/galeri-6.jpeg" alt="Gallery 6" data-caption="Edukasi Keuangan &amp; Literasi Finansial &amp; Teknologi" />
-        <img class="gallery-slide" src="images/gallery/galeri-7.jpeg" alt="Gallery 7" data-caption="Penyerahan penghargaan" />
-        <img class="gallery-slide" src="images/gallery/galeri-8.jpeg" alt="Gallery 8" data-caption="Pengesahaan Mahasiswa Baru Tahun 2025" />
-        <img class="gallery-slide" src="images/gallery/galeri-9.jpeg" alt="Gallery 9" data-caption="Penghargaan sebagai Anggota terbaik HMSI 2025" />
-        <img class="gallery-slide" src="images/gallery/foto pengmas.jpeg" alt="Pengabdian masyarakat di KB 'Aisyiyah 2 Dau" data-caption="Pengabdian Masyarakat di KB &#x27;Aisyiyah 2 Dau — Malang, 11 Desember 2026" />
-        <img class="gallery-slide" src="images/gallery/pengmas2.jpeg" alt="Kegiatan pengabdian masyarakat di KB 'Aisyiyah 2 Dau" data-caption="Pengmas KB &#x27;Aisyiyah 2 Dau — Pendampingan Pengembangan Website Sekolah" />
-        <img class="gallery-slide" src="images/gallery/inovboyo.JPG" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom" data-caption="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom (InovBoyo)" />
-        <img class="gallery-slide" src="images/gallery/inovboyo1.JPG" alt="Juara 1 Surabaya Innovathon 2026 di BRIDA Surabaya" data-caption="Juara 1 Surabaya Innovathon 2026 — Kategori Permasalahan Industri, BRIDA Surabaya" />
-      <button type="button" class="gallery-nav gallery-prev" data-gallery-prev aria-label="Foto sebelumnya">&#8249;</button>
-      <button type="button" class="gallery-nav gallery-next" data-gallery-next aria-label="Foto berikutnya">&#8250;</button>
+    <div class="gallery-stage" data-gallery-stage title="Click to enlarge" data-i18n-attr="title:gallery.enlarge">
+        <img class="gallery-slide is-active" src="images/gallery/galeri-1.jpeg" alt="Gallery 1" data-caption="Best Intern Award — Amartha HQ Jakarta"  data-caption-en="Best Intern Award — Amartha HQ Jakarta" data-caption-id="Penghargaan Best Intern — Amartha HQ Jakarta" />
+        <img class="gallery-slide" src="images/gallery/galeri-2.jpeg" alt="Gallery 2" data-caption="East Java Student Leader Summit"  data-caption-en="East Java Student Leader Summit" data-caption-id="East Java Student Leader Summit" />
+        <img class="gallery-slide" src="images/gallery/galeri-3.jpeg" alt="Gallery 3" data-caption="Amartha Microfinance — Team"  data-caption-en="Amartha Microfinance — Team" data-caption-id="Amartha Microfinance — Tim" />
+        <img class="gallery-slide" src="images/gallery/galeri-4.jpeg" alt="Gallery 4" data-caption="Kepanitiaan Market Day kampus"  data-caption-en="Campus Market Day Committee" data-caption-id="Kepanitiaan Market Day Kampus" />
+        <img class="gallery-slide" src="images/gallery/galeri-5.jpeg" alt="Gallery 5" data-caption="Pengabdian Masyarakat — Community Service"  data-caption-en="Community Service" data-caption-id="Pengabdian Masyarakat" />
+        <img class="gallery-slide" src="images/gallery/galeri-6.jpeg" alt="Gallery 6" data-caption="Edukasi Keuangan &amp; Literasi Finansial &amp; Teknologi"  data-caption-en="Financial &amp; Technology Literacy Education" data-caption-id="Edukasi Keuangan &amp; Literasi Finansial &amp; Teknologi" />
+        <img class="gallery-slide" src="images/gallery/galeri-7.jpeg" alt="Gallery 7" data-caption="Penyerahan penghargaan"  data-caption-en="Award Presentation" data-caption-id="Penyerahan Penghargaan" />
+        <img class="gallery-slide" src="images/gallery/galeri-8.jpeg" alt="Gallery 8" data-caption="Pengesahaan Mahasiswa Baru Tahun 2025"  data-caption-en="2025 New Student Inauguration" data-caption-id="Pengesahan Mahasiswa Baru Tahun 2025" />
+        <img class="gallery-slide" src="images/gallery/galeri-9.jpeg" alt="Gallery 9" data-caption="Penghargaan sebagai Anggota terbaik HMSI 2025"  data-caption-en="Best Member Award — HMSI 2025" data-caption-id="Penghargaan Anggota Terbaik HMSI 2025" />
+        <img class="gallery-slide" src="images/gallery/foto pengmas.jpeg" alt="Pengabdian masyarakat di KB 'Aisyiyah 2 Dau" data-caption="Pengabdian Masyarakat di KB &#x27;Aisyiyah 2 Dau — Malang, 11 Desember 2026"  data-caption-en="Community Service at KB &#x27;Aisyiyah 2 Dau — Malang, December 11, 2026" data-caption-id="Pengabdian Masyarakat di KB &#x27;Aisyiyah 2 Dau — Malang, 11 Desember 2026" />
+        <img class="gallery-slide" src="images/gallery/pengmas2.jpeg" alt="Kegiatan pengabdian masyarakat di KB 'Aisyiyah 2 Dau" data-caption="Pengmas KB &#x27;Aisyiyah 2 Dau — Pendampingan Pengembangan Website Sekolah"  data-caption-en="Community Service at KB &#x27;Aisyiyah 2 Dau — School Website Development Mentoring" data-caption-id="Pengmas KB &#x27;Aisyiyah 2 Dau — Pendampingan Pengembangan Website Sekolah" />
+        <img class="gallery-slide" src="images/gallery/inovboyo.JPG" alt="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom" data-caption="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom (InovBoyo)"  data-caption-en="1st Place Surabaya Innovathon 2026 — Team Duta Telkom (InovBoyo)" data-caption-id="Juara 1 Surabaya Innovathon 2026 — Team Duta Telkom (InovBoyo)" />
+        <img class="gallery-slide" src="images/gallery/inovboyo1.JPG" alt="Juara 1 Surabaya Innovathon 2026 di BRIDA Surabaya" data-caption="Juara 1 Surabaya Innovathon 2026 — Kategori Permasalahan Industri, BRIDA Surabaya"  data-caption-en="1st Place Surabaya Innovathon 2026 — Industrial Problems Category, BRIDA Surabaya" data-caption-id="Juara 1 Surabaya Innovathon 2026 — Kategori Permasalahan Industri, BRIDA Surabaya" />
+      <button type="button" class="gallery-nav gallery-prev" data-gallery-prev aria-label="Previous photo" data-i18n-attr="aria-label:gallery.prev">&#8249;</button>
+      <button type="button" class="gallery-nav gallery-next" data-gallery-next aria-label="Next photo" data-i18n-attr="aria-label:gallery.next">&#8250;</button>
       <span class="gallery-counter" data-gallery-counter>1 / 13</span>
     </div>
     <p class="gallery-caption" data-gallery-caption>Best Intern Award — Amartha HQ Jakarta</p>
@@ -419,12 +422,12 @@
 
 <!-- SKILLS -->
 <section id="skills" class="section reveal">
-    <div class="section-label">SKILLS</div>
+    <div class="section-label" data-i18n="nav.skills">SKILLS</div>
 
     <div class="skills-container">
 
         <div class="skill-category">
-            <h3>Languages</h3>
+            <h3 data-i18n="skills.languages">Languages</h3>
             <div class="skill-tags">
                 <span>Python</span>
                 <span>TypeScript</span>
@@ -438,24 +441,24 @@
         </div>
 
         <div class="skill-category">
-            <h3>Data Science & ML</h3>
+            <h3 data-i18n="skills.ds">Data Science &amp; ML</h3>
             <div class="skill-tags">
-                <span>Statistics</span>
-                <span>Classification</span>
+                <span data-i18n="skills.statistics">Statistics</span>
+                <span data-i18n="skills.classification">Classification</span>
                 <span>SMOTE</span>
-                <span>Model Evaluation</span>
-                <span>Clustering</span>
-                <span>Predictive Analytics</span>
+                <span data-i18n="skills.modelEval">Model Evaluation</span>
+                <span data-i18n="skills.clustering">Clustering</span>
+                <span data-i18n="skills.predictive">Predictive Analytics</span>
                 <span>Pandas</span>
                 <span>scikit-learn</span>
-                <span>Decision Tree</span>
+                <span data-i18n="skills.decisionTree">Decision Tree</span>
                 <span>Random Forest</span>
                 <span>KNN</span>
             </div>
         </div>
 
         <div class="skill-category">
-            <h3>AI & LLM Applications</h3>
+            <h3 data-i18n="skills.ai">AI &amp; LLM Applications</h3>
             <div class="skill-tags">
                 <span>RAG</span>
                 <span>Google Gemini API</span>
@@ -490,7 +493,7 @@
         </div>
 
         <div class="skill-category">
-            <h3>Cloud & Tools</h3>
+            <h3 data-i18n="skills.cloud">Cloud &amp; Tools</h3>
             <div class="skill-tags">
                 <span>Azure App Service</span>
                 <span>Docker</span>
@@ -503,23 +506,23 @@
         </div>
 
         <div class="skill-category">
-            <h3>Fundamentals</h3>
+            <h3 data-i18n="skills.fundamentals">Fundamentals</h3>
             <div class="skill-tags">
-                <span>Data Structures</span>
-                <span>Algorithms</span>
+                <span data-i18n="skills.dataStructures">Data Structures</span>
+                <span data-i18n="skills.algorithms">Algorithms</span>
                 <span>OOP</span>
                 <span>Debugging</span>
             </div>
         </div>
 
         <div class="skill-category">
-            <h3>Soft Skills</h3>
+            <h3 data-i18n="skills.soft">Soft Skills</h3>
             <div class="skill-tags">
-                <span>Problem Solving</span>
-                <span>Communication</span>
-                <span>Teamwork</span>
-                <span>Leadership</span>
-                <span>Public Speaking</span>
+                <span data-i18n="skills.problemSolving">Problem Solving</span>
+                <span data-i18n="skills.communication">Communication</span>
+                <span data-i18n="skills.teamwork">Teamwork</span>
+                <span data-i18n="skills.leadership">Leadership</span>
+                <span data-i18n="skills.publicSpeaking">Public Speaking</span>
             </div>
         </div>
 
@@ -527,53 +530,53 @@
 </section>
 
 <section id="certificates" class="section reveal">
-    <div class="section-label">Certificates</div>
+    <div class="section-label" data-i18n="nav.certificates">Certificates</div>
 
     <div class="gallery-grid">
 
         <div class="gallery-item" onclick="openLightbox('images/certificates/HCNA0212261788_ki_file_cert_page-0001.jpg', ['images/certificates/HCNA0212261788_ki_file_cert_page-0001.jpg', 'images/certificates/HCNA0212261788_ki_file_cert_page-0002.jpg'])">
             <img src="images/certificates/HCNA0212261788_ki_file_cert_page-0001.jpg" alt="HKI - Surat Pencatatan Ciptaan page 1">
-            <div class="caption">HKI Hak Cipta — Buku Panduan Lengkap Penggunaan Website Company Profile Sekolah Alam 'Aisyiyah Dau (No. 001681967) · 2 pages</div>
+            <div class="caption" data-i18n="cert.hki">Copyright HKI — Complete Guidebook for Using the Sekolah Alam 'Aisyiyah Dau Company Profile Website (No. 001681967) · 2 pages</div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox('images/certificates/sertif-1.jpeg')">
             <img src="images/certificates/sertif-1.jpeg" alt="Certificate 1">
-            <div class="caption">[Certificate title 1]</div>
+            <div class="caption" data-i18n="cert.title1">[Certificate title 1]</div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox('images/certificates/sertif-2.jpeg')">
             <img src="images/certificates/sertif-2.jpeg" alt="Certificate 2">
-            <div class="caption">[Certificate title 2]</div>
+            <div class="caption" data-i18n="cert.title2">[Certificate title 2]</div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox('images/certificates/sertif-3.jpeg')">
             <img src="images/certificates/sertif-3.jpeg" alt="Certificate 3">
-            <div class="caption">[Certificate title 3]</div>
+            <div class="caption" data-i18n="cert.title3">[Certificate title 3]</div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox('images/certificates/sertif-4.jpeg')">
             <img src="images/certificates/sertif-4.jpeg" alt="Certificate 4">
-            <div class="caption">[Certificate title 4]</div>
+            <div class="caption" data-i18n="cert.title4">[Certificate title 4]</div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox('images/certificates/sertif-5.jpeg')">
             <img src="images/certificates/sertif-5.jpeg" alt="Certificate 5">
-            <div class="caption">[Certificate title 5]</div>
+            <div class="caption" data-i18n="cert.title5">[Certificate title 5]</div>
         </div>
 
         <div class="gallery-item" onclick="openLightbox('images/certificates/sertif-6.jpeg')">
             <img src="images/certificates/sertif-6.jpeg" alt="Certificate 6">
-            <div class="caption">[Certificate title 6]</div>
+            <div class="caption" data-i18n="cert.title6">[Certificate title 6]</div>
         </div>
 
          <div class="gallery-item" onclick="openLightbox('images/certificates/sertif-8.jpeg')">
             <img src="images/certificates/sertif-8.jpeg" alt="Certificate 8">
-            <div class="caption">Certificate Lumina Coder</div>
+            <div class="caption" data-i18n="cert.lumina">Certificate Lumina Coder</div>
         </div>
 
          <div class="gallery-item" onclick="openLightbox('images/certificates/sertif-9.jpeg')">
             <img src="images/certificates/sertif-9.jpeg" alt="Certificate 9">
-            <div class="caption">SAP HR Certificate</div>
+            <div class="caption" data-i18n="cert.sap">SAP HR Certificate</div>
         </div>
 
     </div>
@@ -581,21 +584,21 @@
 
 <!-- HKI -->
 <section id="hki" class="section reveal">
-  <div class="section-label">HKI — Intellectual Property</div>
+  <div class="section-label" data-i18n="hki.label">HKI — Intellectual Property</div>
   <div class="edu-item">
-    <h3>Surat Pencatatan Ciptaan — Kementerian Hukum RI</h3>
-    <p class="gpa">Hak Cipta · Jenis: Modul · No. Pencatatan 001681967</p>
-    <p><strong>Judul Ciptaan:</strong> Buku Panduan Lengkap Penggunaan Website Company Profile Sekolah Alam 'Aisyiyah Dau</p>
-    <p><strong>Pencipta:</strong> Fandisya Rahman, Adzanil Rachmadhi Putra, dkk (termasuk Muhammad Fisabilillah)</p>
-    <p><strong>Pemegang Hak Cipta:</strong> Universitas Telkom</p>
-    <p class="note">No. Permohonan EC002026258667 · Diumumkan 4 Desember 2026 di Kota Surabaya · Perlindungan 50 tahun. <a href="images/certificates/HCNA0212261788_ki_file_cert.pdf" target="_blank" rel="noopener noreferrer">Lihat sertifikat (PDF) →</a></p>
+    <h3 data-i18n="hki.title">Certificate of Recordation — Ministry of Law of the Republic of Indonesia</h3>
+    <p class="gpa" data-i18n="hki.meta">Copyright · Type: Module · Record No. 001681967</p>
+    <p data-i18n-html="hki.fieldTitle"><strong>Work Title:</strong> Buku Panduan Lengkap Penggunaan Website Company Profile Sekolah Alam 'Aisyiyah Dau</p>
+    <p data-i18n-html="hki.fieldCreator"><strong>Creators:</strong> Fandisya Rahman, Adzanil Rachmadhi Putra, et al. (including Muhammad Fisabilillah)</p>
+    <p data-i18n-html="hki.fieldHolder"><strong>Copyright Holder:</strong> Universitas Telkom</p>
+    <p class="note" data-i18n-html="hki.note">Application No. EC002026258667 · Announced December 4, 2026 in the City of Surabaya · 50-year protection. <a href="images/certificates/HCNA0212261788_ki_file_cert.pdf" target="_blank" rel="noopener noreferrer">View certificate (PDF) →</a></p>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact" class="reveal">
-  <div class="section-label">Contact</div>
-  <p>Let's connect — whether it's for collaboration, internship, or just a chat about tech & business.</p>
+  <div class="section-label" data-i18n="nav.contact">Contact</div>
+  <p data-i18n="contact.desc">Let's connect — whether it's for collaboration, internship, or just a chat about tech &amp; business.</p>
   <div class="contact-links">
     <a href="mailto:muhammadfisabilillah90@gmail.com">muhammadfisabilillah90@gmail.com</a>
     <a href="https://www.instagram.com/fisaabil_?igsh=enZxeDdkMHNoYnV3" target="_blank">Instagram</a>
@@ -603,9 +606,9 @@
   </div>
 </section>
 
-  <button id="back-to-top" class="back-to-top" aria-label="Kembali ke atas">↑</button>
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" data-i18n-attr="aria-label:top.aria">↑</button>
 
-<footer>© 2026 Muhammad Fisabilillah · Surabaya, Jawa Timur</footer>
+<footer data-i18n="footer">© 2026 Muhammad Fisabilillah · Surabaya, East Java</footer>
 
 <!-- LIGHTBOX -->
 <div id="lightbox">
